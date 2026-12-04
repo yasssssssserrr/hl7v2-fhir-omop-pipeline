@@ -1,0 +1,635 @@
+patient_id;visit_number;measured_at;test_code;test_name;result;unit
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b665-c2b430c406be;06.02.2022 03:48;U-BIL;Urin Bilirubin (Streifen);0,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b665-c2b430c406be;06.02.2022 03:48;U-GLU;Urin Glukose (Streifen);2,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b665-c2b430c406be;06.02.2022 03:48;U-KET;Urin Ketone (Streifen);5,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b665-c2b430c406be;06.02.2022 03:48;U-PH;Urin pH (Streifen);6,6;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b665-c2b430c406be;06.02.2022 03:48;U-PROT;Urin Protein (Streifen);335,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b665-c2b430c406be;06.02.2022 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-9fef-f77d8aaecd73;03.04.2022 04:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-9fef-f77d8aaecd73;03.04.2022 04:48;U-GLU;Urin Glukose (Streifen);2,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-9fef-f77d8aaecd73;03.04.2022 04:48;U-KET;Urin Ketone (Streifen);8,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-9fef-f77d8aaecd73;03.04.2022 04:48;U-PH;Urin pH (Streifen);5,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-9fef-f77d8aaecd73;03.04.2022 04:48;U-PROT;Urin Protein (Streifen);360,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-9fef-f77d8aaecd73;03.04.2022 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-1674-0129a7d131af;05.06.2022 04:48;U-BIL;Urin Bilirubin (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-1674-0129a7d131af;05.06.2022 04:48;U-GLU;Urin Glukose (Streifen);1,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-1674-0129a7d131af;05.06.2022 04:48;U-KET;Urin Ketone (Streifen);8,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-1674-0129a7d131af;05.06.2022 04:48;U-PH;Urin pH (Streifen);6,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-1674-0129a7d131af;05.06.2022 04:48;U-PROT;Urin Protein (Streifen);332,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-1674-0129a7d131af;05.06.2022 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-9a37-67aabe75500c;03.07.2022 04:48;U-BIL;Urin Bilirubin (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-9a37-67aabe75500c;03.07.2022 04:48;U-GLU;Urin Glukose (Streifen);1,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-9a37-67aabe75500c;03.07.2022 04:48;U-KET;Urin Ketone (Streifen);17,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-9a37-67aabe75500c;03.07.2022 04:48;U-PH;Urin pH (Streifen);5,1;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-9a37-67aabe75500c;03.07.2022 04:48;U-PROT;Urin Protein (Streifen);270,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-9a37-67aabe75500c;03.07.2022 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dbdc-5b59fa32e28a;07.08.2022 04:48;U-BIL;Urin Bilirubin (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dbdc-5b59fa32e28a;07.08.2022 04:48;U-GLU;Urin Glukose (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dbdc-5b59fa32e28a;07.08.2022 04:48;U-KET;Urin Ketone (Streifen);7,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dbdc-5b59fa32e28a;07.08.2022 04:48;U-PH;Urin pH (Streifen);5,7;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dbdc-5b59fa32e28a;07.08.2022 04:48;U-PROT;Urin Protein (Streifen);283,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dbdc-5b59fa32e28a;07.08.2022 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8db1-db412c924b56;04.09.2022 04:48;U-BIL;Urin Bilirubin (Streifen);1,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8db1-db412c924b56;04.09.2022 04:48;U-GLU;Urin Glukose (Streifen);2,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8db1-db412c924b56;04.09.2022 04:48;U-KET;Urin Ketone (Streifen);17,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8db1-db412c924b56;04.09.2022 04:48;U-PH;Urin pH (Streifen);5,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8db1-db412c924b56;04.09.2022 04:48;U-PROT;Urin Protein (Streifen);311,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8db1-db412c924b56;04.09.2022 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-18d4-ea49336b0b8d;18.09.2022 04:48;U-BIL;Urin Bilirubin (Streifen);1,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-18d4-ea49336b0b8d;18.09.2022 04:48;U-GLU;Urin Glukose (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-18d4-ea49336b0b8d;18.09.2022 04:48;U-KET;Urin Ketone (Streifen);18,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-18d4-ea49336b0b8d;18.09.2022 04:48;U-PH;Urin pH (Streifen);6,6;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-18d4-ea49336b0b8d;18.09.2022 04:48;U-PROT;Urin Protein (Streifen);343,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-18d4-ea49336b0b8d;18.09.2022 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d5f-f83c0bb0ca26;23.10.2022 04:48;U-BIL;Urin Bilirubin (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d5f-f83c0bb0ca26;23.10.2022 04:48;U-GLU;Urin Glukose (Streifen);1,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d5f-f83c0bb0ca26;23.10.2022 04:48;U-KET;Urin Ketone (Streifen);5,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d5f-f83c0bb0ca26;23.10.2022 04:48;U-PH;Urin pH (Streifen);6,1;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d5f-f83c0bb0ca26;23.10.2022 04:48;U-PROT;Urin Protein (Streifen);277,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d5f-f83c0bb0ca26;23.10.2022 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0627-8c0fcf1a2457;30.10.2022 03:48;U-BIL;Urin Bilirubin (Streifen);1,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0627-8c0fcf1a2457;30.10.2022 03:48;U-GLU;Urin Glukose (Streifen);1,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0627-8c0fcf1a2457;30.10.2022 03:48;U-KET;Urin Ketone (Streifen);3,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0627-8c0fcf1a2457;30.10.2022 03:48;U-PH;Urin pH (Streifen);6,1;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0627-8c0fcf1a2457;30.10.2022 03:48;U-PROT;Urin Protein (Streifen);353,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0627-8c0fcf1a2457;30.10.2022 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ff4b-9746e17ac0b1;06.11.2022 03:48;U-BIL;Urin Bilirubin (Streifen);0,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ff4b-9746e17ac0b1;06.11.2022 03:48;U-GLU;Urin Glukose (Streifen);0,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ff4b-9746e17ac0b1;06.11.2022 03:48;U-KET;Urin Ketone (Streifen);16,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ff4b-9746e17ac0b1;06.11.2022 03:48;U-PH;Urin pH (Streifen);5,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ff4b-9746e17ac0b1;06.11.2022 03:48;U-PROT;Urin Protein (Streifen);389,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ff4b-9746e17ac0b1;06.11.2022 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-08b4-a173ae18b7d6;04.12.2022 03:48;U-BIL;Urin Bilirubin (Streifen);0,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-08b4-a173ae18b7d6;04.12.2022 03:48;U-GLU;Urin Glukose (Streifen);1,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-08b4-a173ae18b7d6;04.12.2022 03:48;U-KET;Urin Ketone (Streifen);2,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-08b4-a173ae18b7d6;04.12.2022 03:48;U-PH;Urin pH (Streifen);6,6;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-08b4-a173ae18b7d6;04.12.2022 03:48;U-PROT;Urin Protein (Streifen);217,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-08b4-a173ae18b7d6;04.12.2022 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-965d-80ca4cd6d606;11.12.2022 03:48;U-BIL;Urin Bilirubin (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-965d-80ca4cd6d606;11.12.2022 03:48;U-GLU;Urin Glukose (Streifen);2,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-965d-80ca4cd6d606;11.12.2022 03:48;U-KET;Urin Ketone (Streifen);4,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-965d-80ca4cd6d606;11.12.2022 03:48;U-PH;Urin pH (Streifen);5,8;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-965d-80ca4cd6d606;11.12.2022 03:48;U-PROT;Urin Protein (Streifen);366,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-965d-80ca4cd6d606;11.12.2022 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+46976cf7-b0bf-be20-39a5-9f425a52886d;46976cf7-b0bf-be20-6f96-a53f0d211611;14.01.2023 23:53;U-GLU;Urin Glukose (Streifen);4,7;mg/dL
+46976cf7-b0bf-be20-39a5-9f425a52886d;46976cf7-b0bf-be20-6f96-a53f0d211611;14.01.2023 23:53;U-PH;Urin pH (Streifen);5,5;pH
+46976cf7-b0bf-be20-39a5-9f425a52886d;46976cf7-b0bf-be20-6f96-a53f0d211611;14.01.2023 23:53;U-PROT;Urin Protein (Streifen);5,6;mg/dL
+46976cf7-b0bf-be20-39a5-9f425a52886d;46976cf7-b0bf-be20-6f96-a53f0d211611;14.01.2023 23:53;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+46976cf7-b0bf-be20-39a5-9f425a52886d;46976cf7-b0bf-be20-39b1-4932d2c048ca;15.01.2023 17:17;U-GLU;Urin Glukose (Streifen);0,4;mg/dL
+46976cf7-b0bf-be20-39a5-9f425a52886d;46976cf7-b0bf-be20-39b1-4932d2c048ca;15.01.2023 17:17;U-PH;Urin pH (Streifen);6,7;pH
+46976cf7-b0bf-be20-39a5-9f425a52886d;46976cf7-b0bf-be20-39b1-4932d2c048ca;15.01.2023 17:17;U-PROT;Urin Protein (Streifen);4,6;mg/dL
+46976cf7-b0bf-be20-39a5-9f425a52886d;46976cf7-b0bf-be20-39b1-4932d2c048ca;15.01.2023 17:17;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6ed3-04636b92435e;22.01.2023 03:48;U-BIL;Urin Bilirubin (Streifen);0,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6ed3-04636b92435e;22.01.2023 03:48;U-GLU;Urin Glukose (Streifen);1,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6ed3-04636b92435e;22.01.2023 03:48;U-KET;Urin Ketone (Streifen);5,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6ed3-04636b92435e;22.01.2023 03:48;U-PH;Urin pH (Streifen);5,3;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6ed3-04636b92435e;22.01.2023 03:48;U-PROT;Urin Protein (Streifen);324,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6ed3-04636b92435e;22.01.2023 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-160c-118a9627a947;29.01.2023 03:48;U-BIL;Urin Bilirubin (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-160c-118a9627a947;29.01.2023 03:48;U-GLU;Urin Glukose (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-160c-118a9627a947;29.01.2023 03:48;U-KET;Urin Ketone (Streifen);14,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-160c-118a9627a947;29.01.2023 03:48;U-PH;Urin pH (Streifen);5,3;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-160c-118a9627a947;29.01.2023 03:48;U-PROT;Urin Protein (Streifen);395,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-160c-118a9627a947;29.01.2023 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4b13-1375a367a23b;05.03.2023 03:48;U-BIL;Urin Bilirubin (Streifen);0,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4b13-1375a367a23b;05.03.2023 03:48;U-GLU;Urin Glukose (Streifen);1,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4b13-1375a367a23b;05.03.2023 03:48;U-KET;Urin Ketone (Streifen);18,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4b13-1375a367a23b;05.03.2023 03:48;U-PH;Urin pH (Streifen);6,0;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4b13-1375a367a23b;05.03.2023 03:48;U-PROT;Urin Protein (Streifen);398,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4b13-1375a367a23b;05.03.2023 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-63a6-cf349b5dd8c9;19.03.2023 03:48;U-BIL;Urin Bilirubin (Streifen);0,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-63a6-cf349b5dd8c9;19.03.2023 03:48;U-GLU;Urin Glukose (Streifen);2,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-63a6-cf349b5dd8c9;19.03.2023 03:48;U-KET;Urin Ketone (Streifen);14,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-63a6-cf349b5dd8c9;19.03.2023 03:48;U-PH;Urin pH (Streifen);5,2;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-63a6-cf349b5dd8c9;19.03.2023 03:48;U-PROT;Urin Protein (Streifen);288,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-63a6-cf349b5dd8c9;19.03.2023 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8084-244b3da86fde;02.04.2023 04:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8084-244b3da86fde;02.04.2023 04:48;U-GLU;Urin Glukose (Streifen);0,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8084-244b3da86fde;02.04.2023 04:48;U-KET;Urin Ketone (Streifen);16,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8084-244b3da86fde;02.04.2023 04:48;U-PH;Urin pH (Streifen);5,7;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8084-244b3da86fde;02.04.2023 04:48;U-PROT;Urin Protein (Streifen);231,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8084-244b3da86fde;02.04.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-4efb-58c02578c6d7;14.04.2023 23:11;U-BIL;Urin Bilirubin (Streifen);1,3;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-4efb-58c02578c6d7;14.04.2023 23:11;U-GLU;Urin Glukose (Streifen);1,4;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-4efb-58c02578c6d7;14.04.2023 23:11;U-KET;Urin Ketone (Streifen);4,0;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-4efb-58c02578c6d7;14.04.2023 23:11;U-PH;Urin pH (Streifen);6,1;pH
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-4efb-58c02578c6d7;14.04.2023 23:11;U-PROT;Urin Protein (Streifen);129,7;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-4efb-58c02578c6d7;14.04.2023 23:11;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5312-15f57f76b67a;30.04.2023 04:48;U-BIL;Urin Bilirubin (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5312-15f57f76b67a;30.04.2023 04:48;U-GLU;Urin Glukose (Streifen);2,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5312-15f57f76b67a;30.04.2023 04:48;U-KET;Urin Ketone (Streifen);15,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5312-15f57f76b67a;30.04.2023 04:48;U-PH;Urin pH (Streifen);6,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5312-15f57f76b67a;30.04.2023 04:48;U-PROT;Urin Protein (Streifen);218,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5312-15f57f76b67a;30.04.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5241-7ba29e96b419;14.05.2023 04:48;U-BIL;Urin Bilirubin (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5241-7ba29e96b419;14.05.2023 04:48;U-GLU;Urin Glukose (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5241-7ba29e96b419;14.05.2023 04:48;U-KET;Urin Ketone (Streifen);18,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5241-7ba29e96b419;14.05.2023 04:48;U-PH;Urin pH (Streifen);5,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5241-7ba29e96b419;14.05.2023 04:48;U-PROT;Urin Protein (Streifen);354,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5241-7ba29e96b419;14.05.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+46976cf7-b0bf-be20-39a5-9f425a52886d;46976cf7-b0bf-be20-60e1-87e5240ed03c;17.05.2023 16:51;U-GLU;Urin Glukose (Streifen);13,1;mg/dL
+46976cf7-b0bf-be20-39a5-9f425a52886d;46976cf7-b0bf-be20-60e1-87e5240ed03c;17.05.2023 16:51;U-PH;Urin pH (Streifen);6,7;pH
+46976cf7-b0bf-be20-39a5-9f425a52886d;46976cf7-b0bf-be20-60e1-87e5240ed03c;17.05.2023 16:51;U-PROT;Urin Protein (Streifen);12,8;mg/dL
+46976cf7-b0bf-be20-39a5-9f425a52886d;46976cf7-b0bf-be20-60e1-87e5240ed03c;17.05.2023 16:51;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d84-9ee91a5526f8;21.05.2023 04:48;U-BIL;Urin Bilirubin (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d84-9ee91a5526f8;21.05.2023 04:48;U-GLU;Urin Glukose (Streifen);2,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d84-9ee91a5526f8;21.05.2023 04:48;U-KET;Urin Ketone (Streifen);8,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d84-9ee91a5526f8;21.05.2023 04:48;U-PH;Urin pH (Streifen);6,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d84-9ee91a5526f8;21.05.2023 04:48;U-PROT;Urin Protein (Streifen);312,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d84-9ee91a5526f8;21.05.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2a4b-4efbf8e79662;28.05.2023 04:48;U-BIL;Urin Bilirubin (Streifen);0,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2a4b-4efbf8e79662;28.05.2023 04:48;U-GLU;Urin Glukose (Streifen);1,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2a4b-4efbf8e79662;28.05.2023 04:48;U-KET;Urin Ketone (Streifen);3,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2a4b-4efbf8e79662;28.05.2023 04:48;U-PH;Urin pH (Streifen);5,7;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2a4b-4efbf8e79662;28.05.2023 04:48;U-PROT;Urin Protein (Streifen);218,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2a4b-4efbf8e79662;28.05.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c54e-5dea93ad0036;04.06.2023 04:48;U-BIL;Urin Bilirubin (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c54e-5dea93ad0036;04.06.2023 04:48;U-GLU;Urin Glukose (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c54e-5dea93ad0036;04.06.2023 04:48;U-KET;Urin Ketone (Streifen);0,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c54e-5dea93ad0036;04.06.2023 04:48;U-PH;Urin pH (Streifen);5,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c54e-5dea93ad0036;04.06.2023 04:48;U-PROT;Urin Protein (Streifen);332,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c54e-5dea93ad0036;04.06.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ede2-20559fbd5992;11.06.2023 04:48;U-BIL;Urin Bilirubin (Streifen);1,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ede2-20559fbd5992;11.06.2023 04:48;U-GLU;Urin Glukose (Streifen);1,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ede2-20559fbd5992;11.06.2023 04:48;U-KET;Urin Ketone (Streifen);16,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ede2-20559fbd5992;11.06.2023 04:48;U-PH;Urin pH (Streifen);5,7;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ede2-20559fbd5992;11.06.2023 04:48;U-PROT;Urin Protein (Streifen);330,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ede2-20559fbd5992;11.06.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c881-89c7b2c882f8;02.07.2023 04:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c881-89c7b2c882f8;02.07.2023 04:48;U-GLU;Urin Glukose (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c881-89c7b2c882f8;02.07.2023 04:48;U-KET;Urin Ketone (Streifen);3,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c881-89c7b2c882f8;02.07.2023 04:48;U-PH;Urin pH (Streifen);6,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c881-89c7b2c882f8;02.07.2023 04:48;U-PROT;Urin Protein (Streifen);266,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c881-89c7b2c882f8;02.07.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7ff6-1267bb3b63c7;09.07.2023 04:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7ff6-1267bb3b63c7;09.07.2023 04:48;U-GLU;Urin Glukose (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7ff6-1267bb3b63c7;09.07.2023 04:48;U-KET;Urin Ketone (Streifen);9,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7ff6-1267bb3b63c7;09.07.2023 04:48;U-PH;Urin pH (Streifen);6,1;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7ff6-1267bb3b63c7;09.07.2023 04:48;U-PROT;Urin Protein (Streifen);211,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7ff6-1267bb3b63c7;09.07.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-56a1-0096d2cb8fa1;16.07.2023 04:48;U-BIL;Urin Bilirubin (Streifen);0,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-56a1-0096d2cb8fa1;16.07.2023 04:48;U-GLU;Urin Glukose (Streifen);2,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-56a1-0096d2cb8fa1;16.07.2023 04:48;U-KET;Urin Ketone (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-56a1-0096d2cb8fa1;16.07.2023 04:48;U-PH;Urin pH (Streifen);5,3;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-56a1-0096d2cb8fa1;16.07.2023 04:48;U-PROT;Urin Protein (Streifen);292,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-56a1-0096d2cb8fa1;16.07.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-1e09-a8cdcfd3fa56;21.07.2023 23:11;U-BIL;Urin Bilirubin (Streifen);1,1;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-1e09-a8cdcfd3fa56;21.07.2023 23:11;U-GLU;Urin Glukose (Streifen);2,1;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-1e09-a8cdcfd3fa56;21.07.2023 23:11;U-KET;Urin Ketone (Streifen);9,5;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-1e09-a8cdcfd3fa56;21.07.2023 23:11;U-PH;Urin pH (Streifen);6,1;pH
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-1e09-a8cdcfd3fa56;21.07.2023 23:11;U-PROT;Urin Protein (Streifen);109,2;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-1e09-a8cdcfd3fa56;21.07.2023 23:11;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-446e-2687c64c73a6;23.07.2023 04:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-446e-2687c64c73a6;23.07.2023 04:48;U-GLU;Urin Glukose (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-446e-2687c64c73a6;23.07.2023 04:48;U-KET;Urin Ketone (Streifen);6,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-446e-2687c64c73a6;23.07.2023 04:48;U-PH;Urin pH (Streifen);6,2;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-446e-2687c64c73a6;23.07.2023 04:48;U-PROT;Urin Protein (Streifen);263,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-446e-2687c64c73a6;23.07.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2626-05fdf82a56d6;30.07.2023 04:48;U-BIL;Urin Bilirubin (Streifen);0,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2626-05fdf82a56d6;30.07.2023 04:48;U-GLU;Urin Glukose (Streifen);0,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2626-05fdf82a56d6;30.07.2023 04:48;U-KET;Urin Ketone (Streifen);1,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2626-05fdf82a56d6;30.07.2023 04:48;U-PH;Urin pH (Streifen);6,3;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2626-05fdf82a56d6;30.07.2023 04:48;U-PROT;Urin Protein (Streifen);200,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2626-05fdf82a56d6;30.07.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-060b-d5af5588f7bd;27.08.2023 04:48;U-BIL;Urin Bilirubin (Streifen);0,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-060b-d5af5588f7bd;27.08.2023 04:48;U-GLU;Urin Glukose (Streifen);2,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-060b-d5af5588f7bd;27.08.2023 04:48;U-KET;Urin Ketone (Streifen);1,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-060b-d5af5588f7bd;27.08.2023 04:48;U-PH;Urin pH (Streifen);5,8;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-060b-d5af5588f7bd;27.08.2023 04:48;U-PROT;Urin Protein (Streifen);230,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-060b-d5af5588f7bd;27.08.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6ae9-a0c59ff7f7ce;01.10.2023 04:48;U-BIL;Urin Bilirubin (Streifen);0,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6ae9-a0c59ff7f7ce;01.10.2023 04:48;U-GLU;Urin Glukose (Streifen);2,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6ae9-a0c59ff7f7ce;01.10.2023 04:48;U-KET;Urin Ketone (Streifen);18,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6ae9-a0c59ff7f7ce;01.10.2023 04:48;U-PH;Urin pH (Streifen);6,8;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6ae9-a0c59ff7f7ce;01.10.2023 04:48;U-PROT;Urin Protein (Streifen);275,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6ae9-a0c59ff7f7ce;01.10.2023 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-7353-daa6c48a7b88;20.10.2023 23:11;U-BIL;Urin Bilirubin (Streifen);0,4;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-7353-daa6c48a7b88;20.10.2023 23:11;U-GLU;Urin Glukose (Streifen);2,0;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-7353-daa6c48a7b88;20.10.2023 23:11;U-KET;Urin Ketone (Streifen);14,5;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-7353-daa6c48a7b88;20.10.2023 23:11;U-PH;Urin pH (Streifen);5,2;pH
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-7353-daa6c48a7b88;20.10.2023 23:11;U-PROT;Urin Protein (Streifen);77,3;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-7353-daa6c48a7b88;20.10.2023 23:11;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d663-e94cb1dfcdd0;27.10.2023 23:11;U-BIL;Urin Bilirubin (Streifen);0,8;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d663-e94cb1dfcdd0;27.10.2023 23:11;U-GLU;Urin Glukose (Streifen);2,3;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d663-e94cb1dfcdd0;27.10.2023 23:11;U-KET;Urin Ketone (Streifen);15,0;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d663-e94cb1dfcdd0;27.10.2023 23:11;U-PH;Urin pH (Streifen);6,2;pH
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d663-e94cb1dfcdd0;27.10.2023 23:11;U-PROT;Urin Protein (Streifen);116,8;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d663-e94cb1dfcdd0;27.10.2023 23:11;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a1e3-0c9152e19b6b;29.10.2023 03:48;U-BIL;Urin Bilirubin (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a1e3-0c9152e19b6b;29.10.2023 03:48;U-GLU;Urin Glukose (Streifen);2,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a1e3-0c9152e19b6b;29.10.2023 03:48;U-KET;Urin Ketone (Streifen);8,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a1e3-0c9152e19b6b;29.10.2023 03:48;U-PH;Urin pH (Streifen);5,1;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a1e3-0c9152e19b6b;29.10.2023 03:48;U-PROT;Urin Protein (Streifen);374,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a1e3-0c9152e19b6b;29.10.2023 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-076c-d57ab6a2e388;17.11.2023 22:11;U-BIL;Urin Bilirubin (Streifen);0,3;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-076c-d57ab6a2e388;17.11.2023 22:11;U-GLU;Urin Glukose (Streifen);1,8;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-076c-d57ab6a2e388;17.11.2023 22:11;U-KET;Urin Ketone (Streifen);2,2;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-076c-d57ab6a2e388;17.11.2023 22:11;U-PH;Urin pH (Streifen);5,7;pH
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-076c-d57ab6a2e388;17.11.2023 22:11;U-PROT;Urin Protein (Streifen);109,4;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-076c-d57ab6a2e388;17.11.2023 22:11;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dcfa-3bcf9d677a59;26.11.2023 03:48;U-BIL;Urin Bilirubin (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dcfa-3bcf9d677a59;26.11.2023 03:48;U-GLU;Urin Glukose (Streifen);1,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dcfa-3bcf9d677a59;26.11.2023 03:48;U-KET;Urin Ketone (Streifen);15,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dcfa-3bcf9d677a59;26.11.2023 03:48;U-PH;Urin pH (Streifen);5,5;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dcfa-3bcf9d677a59;26.11.2023 03:48;U-PROT;Urin Protein (Streifen);310,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dcfa-3bcf9d677a59;26.11.2023 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-bea9-c4197bf47d6c;10.12.2023 03:48;U-BIL;Urin Bilirubin (Streifen);0,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-bea9-c4197bf47d6c;10.12.2023 03:48;U-GLU;Urin Glukose (Streifen);1,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-bea9-c4197bf47d6c;10.12.2023 03:48;U-KET;Urin Ketone (Streifen);19,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-bea9-c4197bf47d6c;10.12.2023 03:48;U-PH;Urin pH (Streifen);6,0;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-bea9-c4197bf47d6c;10.12.2023 03:48;U-PROT;Urin Protein (Streifen);258,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-bea9-c4197bf47d6c;10.12.2023 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dd8a-6c7e6adb2914;24.12.2023 03:48;U-BIL;Urin Bilirubin (Streifen);0,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dd8a-6c7e6adb2914;24.12.2023 03:48;U-GLU;Urin Glukose (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dd8a-6c7e6adb2914;24.12.2023 03:48;U-KET;Urin Ketone (Streifen);0,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dd8a-6c7e6adb2914;24.12.2023 03:48;U-PH;Urin pH (Streifen);6,0;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dd8a-6c7e6adb2914;24.12.2023 03:48;U-PROT;Urin Protein (Streifen);286,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dd8a-6c7e6adb2914;24.12.2023 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d680-2900a9dcdead;14.01.2024 03:48;U-BIL;Urin Bilirubin (Streifen);1,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d680-2900a9dcdead;14.01.2024 03:48;U-GLU;Urin Glukose (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d680-2900a9dcdead;14.01.2024 03:48;U-KET;Urin Ketone (Streifen);14,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d680-2900a9dcdead;14.01.2024 03:48;U-PH;Urin pH (Streifen);6,7;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d680-2900a9dcdead;14.01.2024 03:48;U-PROT;Urin Protein (Streifen);326,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d680-2900a9dcdead;14.01.2024 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d9da-dc5d33b5b35a;28.01.2024 03:48;U-BIL;Urin Bilirubin (Streifen);1,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d9da-dc5d33b5b35a;28.01.2024 03:48;U-GLU;Urin Glukose (Streifen);2,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d9da-dc5d33b5b35a;28.01.2024 03:48;U-KET;Urin Ketone (Streifen);16,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d9da-dc5d33b5b35a;28.01.2024 03:48;U-PH;Urin pH (Streifen);5,7;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d9da-dc5d33b5b35a;28.01.2024 03:48;U-PROT;Urin Protein (Streifen);326,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d9da-dc5d33b5b35a;28.01.2024 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-bb71-0f7f39f83643;25.02.2024 03:48;U-BIL;Urin Bilirubin (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-bb71-0f7f39f83643;25.02.2024 03:48;U-GLU;Urin Glukose (Streifen);2,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-bb71-0f7f39f83643;25.02.2024 03:48;U-KET;Urin Ketone (Streifen);4,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-bb71-0f7f39f83643;25.02.2024 03:48;U-PH;Urin pH (Streifen);5,4;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-bb71-0f7f39f83643;25.02.2024 03:48;U-PROT;Urin Protein (Streifen);386,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-bb71-0f7f39f83643;25.02.2024 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3728-c120ea01a41b;24.03.2024 03:48;U-BIL;Urin Bilirubin (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3728-c120ea01a41b;24.03.2024 03:48;U-GLU;Urin Glukose (Streifen);2,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3728-c120ea01a41b;24.03.2024 03:48;U-KET;Urin Ketone (Streifen);13,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3728-c120ea01a41b;24.03.2024 03:48;U-PH;Urin pH (Streifen);5,5;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3728-c120ea01a41b;24.03.2024 03:48;U-PROT;Urin Protein (Streifen);342,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3728-c120ea01a41b;24.03.2024 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-7b6f-d4921ae8cacd;19.04.2024 23:11;U-BIL;Urin Bilirubin (Streifen);0,4;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-7b6f-d4921ae8cacd;19.04.2024 23:11;U-GLU;Urin Glukose (Streifen);2,0;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-7b6f-d4921ae8cacd;19.04.2024 23:11;U-KET;Urin Ketone (Streifen);15,0;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-7b6f-d4921ae8cacd;19.04.2024 23:11;U-PH;Urin pH (Streifen);7,0;pH
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-7b6f-d4921ae8cacd;19.04.2024 23:11;U-PROT;Urin Protein (Streifen);113,5;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-7b6f-d4921ae8cacd;19.04.2024 23:11;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-16d3-9cd02ed30b9c;28.04.2024 04:48;U-BIL;Urin Bilirubin (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-16d3-9cd02ed30b9c;28.04.2024 04:48;U-GLU;Urin Glukose (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-16d3-9cd02ed30b9c;28.04.2024 04:48;U-KET;Urin Ketone (Streifen);15,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-16d3-9cd02ed30b9c;28.04.2024 04:48;U-PH;Urin pH (Streifen);5,8;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-16d3-9cd02ed30b9c;28.04.2024 04:48;U-PROT;Urin Protein (Streifen);220,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-16d3-9cd02ed30b9c;28.04.2024 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b6f1-f776d79b7030;26.05.2024 04:48;U-BIL;Urin Bilirubin (Streifen);1,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b6f1-f776d79b7030;26.05.2024 04:48;U-GLU;Urin Glukose (Streifen);2,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b6f1-f776d79b7030;26.05.2024 04:48;U-KET;Urin Ketone (Streifen);4,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b6f1-f776d79b7030;26.05.2024 04:48;U-PH;Urin pH (Streifen);5,1;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b6f1-f776d79b7030;26.05.2024 04:48;U-PROT;Urin Protein (Streifen);380,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b6f1-f776d79b7030;26.05.2024 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8ac6-cfaacdc470b5;09.06.2024 04:48;U-BIL;Urin Bilirubin (Streifen);1,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8ac6-cfaacdc470b5;09.06.2024 04:48;U-GLU;Urin Glukose (Streifen);1,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8ac6-cfaacdc470b5;09.06.2024 04:48;U-KET;Urin Ketone (Streifen);10,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8ac6-cfaacdc470b5;09.06.2024 04:48;U-PH;Urin pH (Streifen);6,4;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8ac6-cfaacdc470b5;09.06.2024 04:48;U-PROT;Urin Protein (Streifen);215,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8ac6-cfaacdc470b5;09.06.2024 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ed35-a71959ac006d;30.06.2024 04:48;U-BIL;Urin Bilirubin (Streifen);1,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ed35-a71959ac006d;30.06.2024 04:48;U-GLU;Urin Glukose (Streifen);1,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ed35-a71959ac006d;30.06.2024 04:48;U-KET;Urin Ketone (Streifen);9,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ed35-a71959ac006d;30.06.2024 04:48;U-PH;Urin pH (Streifen);6,2;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ed35-a71959ac006d;30.06.2024 04:48;U-PROT;Urin Protein (Streifen);274,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ed35-a71959ac006d;30.06.2024 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4d61-c9a28e54eac1;14.07.2024 04:48;U-BIL;Urin Bilirubin (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4d61-c9a28e54eac1;14.07.2024 04:48;U-GLU;Urin Glukose (Streifen);2,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4d61-c9a28e54eac1;14.07.2024 04:48;U-KET;Urin Ketone (Streifen);3,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4d61-c9a28e54eac1;14.07.2024 04:48;U-PH;Urin pH (Streifen);6,3;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4d61-c9a28e54eac1;14.07.2024 04:48;U-PROT;Urin Protein (Streifen);281,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4d61-c9a28e54eac1;14.07.2024 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8fc2-0916438c2a4d;21.07.2024 04:48;U-BIL;Urin Bilirubin (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8fc2-0916438c2a4d;21.07.2024 04:48;U-GLU;Urin Glukose (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8fc2-0916438c2a4d;21.07.2024 04:48;U-KET;Urin Ketone (Streifen);6,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8fc2-0916438c2a4d;21.07.2024 04:48;U-PH;Urin pH (Streifen);6,6;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8fc2-0916438c2a4d;21.07.2024 04:48;U-PROT;Urin Protein (Streifen);273,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8fc2-0916438c2a4d;21.07.2024 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d10-e2c2a02f7213;11.08.2024 04:48;U-BIL;Urin Bilirubin (Streifen);0,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d10-e2c2a02f7213;11.08.2024 04:48;U-GLU;Urin Glukose (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d10-e2c2a02f7213;11.08.2024 04:48;U-KET;Urin Ketone (Streifen);17,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d10-e2c2a02f7213;11.08.2024 04:48;U-PH;Urin pH (Streifen);6,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d10-e2c2a02f7213;11.08.2024 04:48;U-PROT;Urin Protein (Streifen);256,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-2d10-e2c2a02f7213;11.08.2024 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-95a2-1aa09c48ffdf;08.09.2024 04:48;U-BIL;Urin Bilirubin (Streifen);0,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-95a2-1aa09c48ffdf;08.09.2024 04:48;U-GLU;Urin Glukose (Streifen);1,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-95a2-1aa09c48ffdf;08.09.2024 04:48;U-KET;Urin Ketone (Streifen);19,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-95a2-1aa09c48ffdf;08.09.2024 04:48;U-PH;Urin pH (Streifen);6,1;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-95a2-1aa09c48ffdf;08.09.2024 04:48;U-PROT;Urin Protein (Streifen);343,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-95a2-1aa09c48ffdf;08.09.2024 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0d71-cffbf06161b3;20.10.2024 04:48;U-BIL;Urin Bilirubin (Streifen);1,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0d71-cffbf06161b3;20.10.2024 04:48;U-GLU;Urin Glukose (Streifen);2,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0d71-cffbf06161b3;20.10.2024 04:48;U-KET;Urin Ketone (Streifen);5,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0d71-cffbf06161b3;20.10.2024 04:48;U-PH;Urin pH (Streifen);5,5;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0d71-cffbf06161b3;20.10.2024 04:48;U-PROT;Urin Protein (Streifen);243,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0d71-cffbf06161b3;20.10.2024 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ab22-9cf5ef168a2a;24.11.2024 03:48;U-BIL;Urin Bilirubin (Streifen);1,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ab22-9cf5ef168a2a;24.11.2024 03:48;U-GLU;Urin Glukose (Streifen);1,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ab22-9cf5ef168a2a;24.11.2024 03:48;U-KET;Urin Ketone (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ab22-9cf5ef168a2a;24.11.2024 03:48;U-PH;Urin pH (Streifen);5,0;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ab22-9cf5ef168a2a;24.11.2024 03:48;U-PROT;Urin Protein (Streifen);284,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-ab22-9cf5ef168a2a;24.11.2024 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3f49-0f9f735e935d;22.12.2024 03:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3f49-0f9f735e935d;22.12.2024 03:48;U-GLU;Urin Glukose (Streifen);1,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3f49-0f9f735e935d;22.12.2024 03:48;U-KET;Urin Ketone (Streifen);3,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3f49-0f9f735e935d;22.12.2024 03:48;U-PH;Urin pH (Streifen);6,5;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3f49-0f9f735e935d;22.12.2024 03:48;U-PROT;Urin Protein (Streifen);378,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3f49-0f9f735e935d;22.12.2024 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b49a-3b255944e08d;29.12.2024 03:48;U-BIL;Urin Bilirubin (Streifen);0,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b49a-3b255944e08d;29.12.2024 03:48;U-GLU;Urin Glukose (Streifen);2,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b49a-3b255944e08d;29.12.2024 03:48;U-KET;Urin Ketone (Streifen);11,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b49a-3b255944e08d;29.12.2024 03:48;U-PH;Urin pH (Streifen);6,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b49a-3b255944e08d;29.12.2024 03:48;U-PROT;Urin Protein (Streifen);206,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b49a-3b255944e08d;29.12.2024 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-eae1-09c34ba8fcc6;19.01.2025 03:48;U-BIL;Urin Bilirubin (Streifen);1,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-eae1-09c34ba8fcc6;19.01.2025 03:48;U-GLU;Urin Glukose (Streifen);2,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-eae1-09c34ba8fcc6;19.01.2025 03:48;U-KET;Urin Ketone (Streifen);19,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-eae1-09c34ba8fcc6;19.01.2025 03:48;U-PH;Urin pH (Streifen);5,6;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-eae1-09c34ba8fcc6;19.01.2025 03:48;U-PROT;Urin Protein (Streifen);375,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-eae1-09c34ba8fcc6;19.01.2025 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-57c2-edebf22e01d6;16.02.2025 03:48;U-BIL;Urin Bilirubin (Streifen);0,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-57c2-edebf22e01d6;16.02.2025 03:48;U-GLU;Urin Glukose (Streifen);1,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-57c2-edebf22e01d6;16.02.2025 03:48;U-KET;Urin Ketone (Streifen);9,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-57c2-edebf22e01d6;16.02.2025 03:48;U-PH;Urin pH (Streifen);5,8;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-57c2-edebf22e01d6;16.02.2025 03:48;U-PROT;Urin Protein (Streifen);398,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-57c2-edebf22e01d6;16.02.2025 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-16d2-1ced6da67399;23.03.2025 03:48;U-BIL;Urin Bilirubin (Streifen);1,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-16d2-1ced6da67399;23.03.2025 03:48;U-GLU;Urin Glukose (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-16d2-1ced6da67399;23.03.2025 03:48;U-KET;Urin Ketone (Streifen);7,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-16d2-1ced6da67399;23.03.2025 03:48;U-PH;Urin pH (Streifen);6,2;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-16d2-1ced6da67399;23.03.2025 03:48;U-PROT;Urin Protein (Streifen);288,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-16d2-1ced6da67399;23.03.2025 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3acb-7d46ccb1ed3a;20.04.2025 04:48;U-BIL;Urin Bilirubin (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3acb-7d46ccb1ed3a;20.04.2025 04:48;U-GLU;Urin Glukose (Streifen);0,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3acb-7d46ccb1ed3a;20.04.2025 04:48;U-KET;Urin Ketone (Streifen);16,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3acb-7d46ccb1ed3a;20.04.2025 04:48;U-PH;Urin pH (Streifen);5,5;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3acb-7d46ccb1ed3a;20.04.2025 04:48;U-PROT;Urin Protein (Streifen);379,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3acb-7d46ccb1ed3a;20.04.2025 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-b205-3b30f3b63afa;25.04.2025 23:11;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-b205-3b30f3b63afa;25.04.2025 23:11;U-GLU;Urin Glukose (Streifen);0,6;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-b205-3b30f3b63afa;25.04.2025 23:11;U-KET;Urin Ketone (Streifen);16,5;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-b205-3b30f3b63afa;25.04.2025 23:11;U-PH;Urin pH (Streifen);6,6;pH
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-b205-3b30f3b63afa;25.04.2025 23:11;U-PROT;Urin Protein (Streifen);72,5;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-b205-3b30f3b63afa;25.04.2025 23:11;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-41a0-3d3d95da8b3b;18.05.2025 04:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-41a0-3d3d95da8b3b;18.05.2025 04:48;U-GLU;Urin Glukose (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-41a0-3d3d95da8b3b;18.05.2025 04:48;U-KET;Urin Ketone (Streifen);5,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-41a0-3d3d95da8b3b;18.05.2025 04:48;U-PH;Urin pH (Streifen);6,5;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-41a0-3d3d95da8b3b;18.05.2025 04:48;U-PROT;Urin Protein (Streifen);200,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-41a0-3d3d95da8b3b;18.05.2025 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d4bb-1cbe735e0d89;15.06.2025 04:48;U-BIL;Urin Bilirubin (Streifen);1,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d4bb-1cbe735e0d89;15.06.2025 04:48;U-GLU;Urin Glukose (Streifen);0,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d4bb-1cbe735e0d89;15.06.2025 04:48;U-KET;Urin Ketone (Streifen);18,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d4bb-1cbe735e0d89;15.06.2025 04:48;U-PH;Urin pH (Streifen);6,5;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d4bb-1cbe735e0d89;15.06.2025 04:48;U-PROT;Urin Protein (Streifen);388,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d4bb-1cbe735e0d89;15.06.2025 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-072f-11de311efc83;22.06.2025 04:48;U-BIL;Urin Bilirubin (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-072f-11de311efc83;22.06.2025 04:48;U-GLU;Urin Glukose (Streifen);2,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-072f-11de311efc83;22.06.2025 04:48;U-KET;Urin Ketone (Streifen);11,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-072f-11de311efc83;22.06.2025 04:48;U-PH;Urin pH (Streifen);7,0;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-072f-11de311efc83;22.06.2025 04:48;U-PROT;Urin Protein (Streifen);311,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-072f-11de311efc83;22.06.2025 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-58e3-0e1f699d74d0;29.06.2025 08:41;U-BIL;Urin Bilirubin (Streifen);0,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-58e3-0e1f699d74d0;29.06.2025 08:41;U-GLU;Urin Glukose (Streifen);2,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-58e3-0e1f699d74d0;29.06.2025 08:41;U-KET;Urin Ketone (Streifen);4,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-58e3-0e1f699d74d0;29.06.2025 08:41;U-PH;Urin pH (Streifen);5,3;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-58e3-0e1f699d74d0;29.06.2025 08:41;U-PROT;Urin Protein (Streifen);445,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-58e3-0e1f699d74d0;29.06.2025 08:41;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5e25-f4644c0a0ca6;30.07.2025 14:01;U-BIL;Urin Bilirubin (Streifen);0,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5e25-f4644c0a0ca6;30.07.2025 14:01;U-GLU;Urin Glukose (Streifen);2,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5e25-f4644c0a0ca6;30.07.2025 14:01;U-KET;Urin Ketone (Streifen);19,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5e25-f4644c0a0ca6;30.07.2025 14:01;U-PH;Urin pH (Streifen);6,1;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5e25-f4644c0a0ca6;30.07.2025 14:01;U-PROT;Urin Protein (Streifen);316,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5e25-f4644c0a0ca6;30.07.2025 14:01;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-e9ee-84909d7359f6;17.08.2025 04:48;U-BIL;Urin Bilirubin (Streifen);0,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-e9ee-84909d7359f6;17.08.2025 04:48;U-GLU;Urin Glukose (Streifen);1,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-e9ee-84909d7359f6;17.08.2025 04:48;U-KET;Urin Ketone (Streifen);10,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-e9ee-84909d7359f6;17.08.2025 04:48;U-PH;Urin pH (Streifen);5,6;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-e9ee-84909d7359f6;17.08.2025 04:48;U-PROT;Urin Protein (Streifen);318,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-e9ee-84909d7359f6;17.08.2025 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3b46-03224330f21a;30.08.2025 14:48;U-BIL;Urin Bilirubin (Streifen);1,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3b46-03224330f21a;30.08.2025 14:48;U-GLU;Urin Glukose (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3b46-03224330f21a;30.08.2025 14:48;U-KET;Urin Ketone (Streifen);11,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3b46-03224330f21a;30.08.2025 14:48;U-PH;Urin pH (Streifen);5,4;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3b46-03224330f21a;30.08.2025 14:48;U-PROT;Urin Protein (Streifen);352,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-3b46-03224330f21a;30.08.2025 14:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4977-536af29c9d7b;28.09.2025 04:48;U-BIL;Urin Bilirubin (Streifen);0,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4977-536af29c9d7b;28.09.2025 04:48;U-GLU;Urin Glukose (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4977-536af29c9d7b;28.09.2025 04:48;U-KET;Urin Ketone (Streifen);15,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4977-536af29c9d7b;28.09.2025 04:48;U-PH;Urin pH (Streifen);6,1;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4977-536af29c9d7b;28.09.2025 04:48;U-PROT;Urin Protein (Streifen);362,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4977-536af29c9d7b;28.09.2025 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c1fc-25de885b4d5a;05.10.2025 04:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c1fc-25de885b4d5a;05.10.2025 04:48;U-GLU;Urin Glukose (Streifen);1,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c1fc-25de885b4d5a;05.10.2025 04:48;U-KET;Urin Ketone (Streifen);19,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c1fc-25de885b4d5a;05.10.2025 04:48;U-PH;Urin pH (Streifen);5,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c1fc-25de885b4d5a;05.10.2025 04:48;U-PROT;Urin Protein (Streifen);325,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c1fc-25de885b4d5a;05.10.2025 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5ef5-187f21871ccf;19.10.2025 08:31;U-BIL;Urin Bilirubin (Streifen);0,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5ef5-187f21871ccf;19.10.2025 08:31;U-GLU;Urin Glukose (Streifen);0,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5ef5-187f21871ccf;19.10.2025 08:31;U-KET;Urin Ketone (Streifen);12,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5ef5-187f21871ccf;19.10.2025 08:31;U-PH;Urin pH (Streifen);5,4;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5ef5-187f21871ccf;19.10.2025 08:31;U-PROT;Urin Protein (Streifen);277,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-5ef5-187f21871ccf;19.10.2025 08:31;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a4ba-fed65794c951;26.10.2025 03:48;U-BIL;Urin Bilirubin (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a4ba-fed65794c951;26.10.2025 03:48;U-GLU;Urin Glukose (Streifen);2,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a4ba-fed65794c951;26.10.2025 03:48;U-KET;Urin Ketone (Streifen);11,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a4ba-fed65794c951;26.10.2025 03:48;U-PH;Urin pH (Streifen);5,6;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a4ba-fed65794c951;26.10.2025 03:48;U-PROT;Urin Protein (Streifen);272,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a4ba-fed65794c951;26.10.2025 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d879-81521dc80010;07.11.2025 22:11;U-BIL;Urin Bilirubin (Streifen);1,4;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d879-81521dc80010;07.11.2025 22:11;U-GLU;Urin Glukose (Streifen);0,9;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d879-81521dc80010;07.11.2025 22:11;U-KET;Urin Ketone (Streifen);17,1;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d879-81521dc80010;07.11.2025 22:11;U-PH;Urin pH (Streifen);5,3;pH
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d879-81521dc80010;07.11.2025 22:11;U-PROT;Urin Protein (Streifen);144,4;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d879-81521dc80010;07.11.2025 22:11;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0a45-9d14e6dc02a4;09.11.2025 03:48;U-BIL;Urin Bilirubin (Streifen);1,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0a45-9d14e6dc02a4;09.11.2025 03:48;U-GLU;Urin Glukose (Streifen);0,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0a45-9d14e6dc02a4;09.11.2025 03:48;U-KET;Urin Ketone (Streifen);9,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0a45-9d14e6dc02a4;09.11.2025 03:48;U-PH;Urin pH (Streifen);6,6;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0a45-9d14e6dc02a4;09.11.2025 03:48;U-PROT;Urin Protein (Streifen);445,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-0a45-9d14e6dc02a4;09.11.2025 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-f1e8-a93a6cf082ab;19.11.2025 10:26;U-BIL;Urin Bilirubin (Streifen);0,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-f1e8-a93a6cf082ab;19.11.2025 10:26;U-GLU;Urin Glukose (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-f1e8-a93a6cf082ab;19.11.2025 10:26;U-KET;Urin Ketone (Streifen);4,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-f1e8-a93a6cf082ab;19.11.2025 10:26;U-PH;Urin pH (Streifen);6,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-f1e8-a93a6cf082ab;19.11.2025 10:26;U-PROT;Urin Protein (Streifen);349,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-f1e8-a93a6cf082ab;19.11.2025 10:26;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d016-63169edec934;12.12.2025 22:11;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d016-63169edec934;12.12.2025 22:11;U-GLU;Urin Glukose (Streifen);1,4;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d016-63169edec934;12.12.2025 22:11;U-KET;Urin Ketone (Streifen);4,6;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d016-63169edec934;12.12.2025 22:11;U-PH;Urin pH (Streifen);6,5;pH
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d016-63169edec934;12.12.2025 22:11;U-PROT;Urin Protein (Streifen);119,8;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-d016-63169edec934;12.12.2025 22:11;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4fe0-db07920f2ad2;20.12.2025 11:46;U-BIL;Urin Bilirubin (Streifen);0,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4fe0-db07920f2ad2;20.12.2025 11:46;U-GLU;Urin Glukose (Streifen);2,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4fe0-db07920f2ad2;20.12.2025 11:46;U-KET;Urin Ketone (Streifen);20,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4fe0-db07920f2ad2;20.12.2025 11:46;U-PH;Urin pH (Streifen);6,4;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4fe0-db07920f2ad2;20.12.2025 11:46;U-PROT;Urin Protein (Streifen);428,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4fe0-db07920f2ad2;20.12.2025 11:46;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-558e-8637648029b5;28.12.2025 03:48;U-BIL;Urin Bilirubin (Streifen);0,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-558e-8637648029b5;28.12.2025 03:48;U-GLU;Urin Glukose (Streifen);0,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-558e-8637648029b5;28.12.2025 03:48;U-KET;Urin Ketone (Streifen);5,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-558e-8637648029b5;28.12.2025 03:48;U-PH;Urin pH (Streifen);6,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-558e-8637648029b5;28.12.2025 03:48;U-PROT;Urin Protein (Streifen);318,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-558e-8637648029b5;28.12.2025 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-31e0-1b461d996f27;04.01.2026 03:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-31e0-1b461d996f27;04.01.2026 03:48;U-GLU;Urin Glukose (Streifen);1,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-31e0-1b461d996f27;04.01.2026 03:48;U-KET;Urin Ketone (Streifen);2,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-31e0-1b461d996f27;04.01.2026 03:48;U-PH;Urin pH (Streifen);6,4;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-31e0-1b461d996f27;04.01.2026 03:48;U-PROT;Urin Protein (Streifen);329,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-31e0-1b461d996f27;04.01.2026 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+d20bc0bc-3051-ae6f-f391-ceec7ec0370f;d20bc0bc-3051-ae6f-7249-7d0ca8fdd9ea;19.01.2026 13:40;U-GLU;Urin Glukose (Streifen);5,5;mg/dL
+d20bc0bc-3051-ae6f-f391-ceec7ec0370f;d20bc0bc-3051-ae6f-7249-7d0ca8fdd9ea;19.01.2026 13:40;U-PH;Urin pH (Streifen);5,8;pH
+d20bc0bc-3051-ae6f-f391-ceec7ec0370f;d20bc0bc-3051-ae6f-7249-7d0ca8fdd9ea;19.01.2026 13:40;U-PROT;Urin Protein (Streifen);0,9;mg/dL
+d20bc0bc-3051-ae6f-f391-ceec7ec0370f;d20bc0bc-3051-ae6f-7249-7d0ca8fdd9ea;19.01.2026 13:40;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b303-0c4a22316a45;20.01.2026 16:31;U-BIL;Urin Bilirubin (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b303-0c4a22316a45;20.01.2026 16:31;U-GLU;Urin Glukose (Streifen);2,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b303-0c4a22316a45;20.01.2026 16:31;U-KET;Urin Ketone (Streifen);12,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b303-0c4a22316a45;20.01.2026 16:31;U-PH;Urin pH (Streifen);6,2;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b303-0c4a22316a45;20.01.2026 16:31;U-PROT;Urin Protein (Streifen);428,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b303-0c4a22316a45;20.01.2026 16:31;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6a66-61e402ae36d3;01.02.2026 03:48;U-BIL;Urin Bilirubin (Streifen);0,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6a66-61e402ae36d3;01.02.2026 03:48;U-GLU;Urin Glukose (Streifen);2,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6a66-61e402ae36d3;01.02.2026 03:48;U-KET;Urin Ketone (Streifen);11,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6a66-61e402ae36d3;01.02.2026 03:48;U-PH;Urin pH (Streifen);6,6;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6a66-61e402ae36d3;01.02.2026 03:48;U-PROT;Urin Protein (Streifen);299,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6a66-61e402ae36d3;01.02.2026 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a355-296be8597326;22.02.2026 03:48;U-BIL;Urin Bilirubin (Streifen);0,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a355-296be8597326;22.02.2026 03:48;U-GLU;Urin Glukose (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a355-296be8597326;22.02.2026 03:48;U-KET;Urin Ketone (Streifen);15,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a355-296be8597326;22.02.2026 03:48;U-PH;Urin pH (Streifen);5,4;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a355-296be8597326;22.02.2026 03:48;U-PROT;Urin Protein (Streifen);335,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-a355-296be8597326;22.02.2026 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b16f-211625c614e9;01.03.2026 03:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b16f-211625c614e9;01.03.2026 03:48;U-GLU;Urin Glukose (Streifen);1,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b16f-211625c614e9;01.03.2026 03:48;U-KET;Urin Ketone (Streifen);12,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b16f-211625c614e9;01.03.2026 03:48;U-PH;Urin pH (Streifen);6,2;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b16f-211625c614e9;01.03.2026 03:48;U-PROT;Urin Protein (Streifen);298,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-b16f-211625c614e9;01.03.2026 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4607-e6fcedf56860;08.03.2026 03:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4607-e6fcedf56860;08.03.2026 03:48;U-GLU;Urin Glukose (Streifen);0,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4607-e6fcedf56860;08.03.2026 03:48;U-KET;Urin Ketone (Streifen);17,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4607-e6fcedf56860;08.03.2026 03:48;U-PH;Urin pH (Streifen);5,1;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4607-e6fcedf56860;08.03.2026 03:48;U-PROT;Urin Protein (Streifen);311,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-4607-e6fcedf56860;08.03.2026 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c121-f32c228f5380;15.03.2026 07:29;U-BIL;Urin Bilirubin (Streifen);1,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c121-f32c228f5380;15.03.2026 07:29;U-GLU;Urin Glukose (Streifen);0,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c121-f32c228f5380;15.03.2026 07:29;U-KET;Urin Ketone (Streifen);12,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c121-f32c228f5380;15.03.2026 07:29;U-PH;Urin pH (Streifen);6,3;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c121-f32c228f5380;15.03.2026 07:29;U-PROT;Urin Protein (Streifen);298,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c121-f32c228f5380;15.03.2026 07:29;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7537-3f5ac91558e7;15.04.2026 15:03;U-BIL;Urin Bilirubin (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7537-3f5ac91558e7;15.04.2026 15:03;U-GLU;Urin Glukose (Streifen);1,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7537-3f5ac91558e7;15.04.2026 15:03;U-KET;Urin Ketone (Streifen);17,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7537-3f5ac91558e7;15.04.2026 15:03;U-PH;Urin pH (Streifen);5,5;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7537-3f5ac91558e7;15.04.2026 15:03;U-PROT;Urin Protein (Streifen);449,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7537-3f5ac91558e7;15.04.2026 15:03;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-b54b-432cbfbd07cd;01.05.2026 23:11;U-BIL;Urin Bilirubin (Streifen);1,0;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-b54b-432cbfbd07cd;01.05.2026 23:11;U-GLU;Urin Glukose (Streifen);0,5;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-b54b-432cbfbd07cd;01.05.2026 23:11;U-KET;Urin Ketone (Streifen);1,3;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-b54b-432cbfbd07cd;01.05.2026 23:11;U-PH;Urin pH (Streifen);6,8;pH
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-b54b-432cbfbd07cd;01.05.2026 23:11;U-PROT;Urin Protein (Streifen);138,3;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-b54b-432cbfbd07cd;01.05.2026 23:11;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d10c-5b8a33cac7ea;17.05.2026 04:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d10c-5b8a33cac7ea;17.05.2026 04:48;U-GLU;Urin Glukose (Streifen);1,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d10c-5b8a33cac7ea;17.05.2026 04:48;U-KET;Urin Ketone (Streifen);5,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d10c-5b8a33cac7ea;17.05.2026 04:48;U-PH;Urin pH (Streifen);7,0;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d10c-5b8a33cac7ea;17.05.2026 04:48;U-PROT;Urin Protein (Streifen);294,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d10c-5b8a33cac7ea;17.05.2026 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-905f-85e97528dd48;24.05.2026 07:55;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-905f-85e97528dd48;24.05.2026 07:55;U-GLU;Urin Glukose (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-905f-85e97528dd48;24.05.2026 07:55;U-KET;Urin Ketone (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-905f-85e97528dd48;24.05.2026 07:55;U-PH;Urin pH (Streifen);5,1;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-905f-85e97528dd48;24.05.2026 07:55;U-PROT;Urin Protein (Streifen);252,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-905f-85e97528dd48;24.05.2026 07:55;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-a6ca-06ec37df9ef4;05.06.2026 23:11;U-BIL;Urin Bilirubin (Streifen);1,1;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-a6ca-06ec37df9ef4;05.06.2026 23:11;U-GLU;Urin Glukose (Streifen);1,5;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-a6ca-06ec37df9ef4;05.06.2026 23:11;U-KET;Urin Ketone (Streifen);10,8;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-a6ca-06ec37df9ef4;05.06.2026 23:11;U-PH;Urin pH (Streifen);5,4;pH
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-a6ca-06ec37df9ef4;05.06.2026 23:11;U-PROT;Urin Protein (Streifen);120,7;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-a6ca-06ec37df9ef4;05.06.2026 23:11;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-92c2-9a9c31965841;14.06.2026 04:48;U-BIL;Urin Bilirubin (Streifen);0,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-92c2-9a9c31965841;14.06.2026 04:48;U-GLU;Urin Glukose (Streifen);2,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-92c2-9a9c31965841;14.06.2026 04:48;U-KET;Urin Ketone (Streifen);2,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-92c2-9a9c31965841;14.06.2026 04:48;U-PH;Urin pH (Streifen);5,6;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-92c2-9a9c31965841;14.06.2026 04:48;U-PROT;Urin Protein (Streifen);402,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-92c2-9a9c31965841;14.06.2026 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7be2-7026f893804a;24.06.2026 10:46;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7be2-7026f893804a;24.06.2026 10:46;U-GLU;Urin Glukose (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7be2-7026f893804a;24.06.2026 10:46;U-KET;Urin Ketone (Streifen);9,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7be2-7026f893804a;24.06.2026 10:46;U-PH;Urin pH (Streifen);7,0;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7be2-7026f893804a;24.06.2026 10:46;U-PROT;Urin Protein (Streifen);262,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-7be2-7026f893804a;24.06.2026 10:46;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-217b-e402c751e295;26.07.2026 04:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-217b-e402c751e295;26.07.2026 04:48;U-GLU;Urin Glukose (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-217b-e402c751e295;26.07.2026 04:48;U-KET;Urin Ketone (Streifen);10,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-217b-e402c751e295;26.07.2026 04:48;U-PH;Urin pH (Streifen);6,0;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-217b-e402c751e295;26.07.2026 04:48;U-PROT;Urin Protein (Streifen);250,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-217b-e402c751e295;26.07.2026 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-422c-ba271ff6e3ff;02.08.2026 07:08;U-BIL;Urin Bilirubin (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-422c-ba271ff6e3ff;02.08.2026 07:08;U-GLU;Urin Glukose (Streifen);1,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-422c-ba271ff6e3ff;02.08.2026 07:08;U-KET;Urin Ketone (Streifen);5,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-422c-ba271ff6e3ff;02.08.2026 07:08;U-PH;Urin pH (Streifen);5,7;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-422c-ba271ff6e3ff;02.08.2026 07:08;U-PROT;Urin Protein (Streifen);310,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-422c-ba271ff6e3ff;02.08.2026 07:08;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6d84-61b84204e934;16.08.2026 04:48;U-BIL;Urin Bilirubin (Streifen);1,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6d84-61b84204e934;16.08.2026 04:48;U-GLU;Urin Glukose (Streifen);1,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6d84-61b84204e934;16.08.2026 04:48;U-KET;Urin Ketone (Streifen);13,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6d84-61b84204e934;16.08.2026 04:48;U-PH;Urin pH (Streifen);6,7;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6d84-61b84204e934;16.08.2026 04:48;U-PROT;Urin Protein (Streifen);401,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-6d84-61b84204e934;16.08.2026 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d773-70b46d7db598;02.09.2026 11:01;U-BIL;Urin Bilirubin (Streifen);1,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d773-70b46d7db598;02.09.2026 11:01;U-GLU;Urin Glukose (Streifen);1,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d773-70b46d7db598;02.09.2026 11:01;U-KET;Urin Ketone (Streifen);6,7;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d773-70b46d7db598;02.09.2026 11:01;U-PH;Urin pH (Streifen);6,5;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d773-70b46d7db598;02.09.2026 11:01;U-PROT;Urin Protein (Streifen);303,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-d773-70b46d7db598;02.09.2026 11:01;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dab3-12f22c57b45f;13.09.2026 04:48;U-BIL;Urin Bilirubin (Streifen);0,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dab3-12f22c57b45f;13.09.2026 04:48;U-GLU;Urin Glukose (Streifen);2,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dab3-12f22c57b45f;13.09.2026 04:48;U-KET;Urin Ketone (Streifen);13,8;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dab3-12f22c57b45f;13.09.2026 04:48;U-PH;Urin pH (Streifen);7,0;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dab3-12f22c57b45f;13.09.2026 04:48;U-PROT;Urin Protein (Streifen);388,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-dab3-12f22c57b45f;13.09.2026 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-65f5-de7bdb862b19;20.09.2026 04:48;U-BIL;Urin Bilirubin (Streifen);0,6;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-65f5-de7bdb862b19;20.09.2026 04:48;U-GLU;Urin Glukose (Streifen);1,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-65f5-de7bdb862b19;20.09.2026 04:48;U-KET;Urin Ketone (Streifen);2,5;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-65f5-de7bdb862b19;20.09.2026 04:48;U-PH;Urin pH (Streifen);6,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-65f5-de7bdb862b19;20.09.2026 04:48;U-PROT;Urin Protein (Streifen);305,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-65f5-de7bdb862b19;20.09.2026 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c33e-0e099400de6f;27.09.2026 04:48;U-BIL;Urin Bilirubin (Streifen);0,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c33e-0e099400de6f;27.09.2026 04:48;U-GLU;Urin Glukose (Streifen);1,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c33e-0e099400de6f;27.09.2026 04:48;U-KET;Urin Ketone (Streifen);15,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c33e-0e099400de6f;27.09.2026 04:48;U-PH;Urin pH (Streifen);6,2;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c33e-0e099400de6f;27.09.2026 04:48;U-PROT;Urin Protein (Streifen);297,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-c33e-0e099400de6f;27.09.2026 04:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8485-c1a72de93ad9;11.10.2026 07:56;U-BIL;Urin Bilirubin (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8485-c1a72de93ad9;11.10.2026 07:56;U-GLU;Urin Glukose (Streifen);2,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8485-c1a72de93ad9;11.10.2026 07:56;U-KET;Urin Ketone (Streifen);10,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8485-c1a72de93ad9;11.10.2026 07:56;U-PH;Urin pH (Streifen);6,8;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8485-c1a72de93ad9;11.10.2026 07:56;U-PROT;Urin Protein (Streifen);374,4;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8485-c1a72de93ad9;11.10.2026 07:56;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-90df-5e24a81d5ddd;08.11.2026 03:48;U-BIL;Urin Bilirubin (Streifen);0,2;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-90df-5e24a81d5ddd;08.11.2026 03:48;U-GLU;Urin Glukose (Streifen);1,1;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-90df-5e24a81d5ddd;08.11.2026 03:48;U-KET;Urin Ketone (Streifen);11,3;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-90df-5e24a81d5ddd;08.11.2026 03:48;U-PH;Urin pH (Streifen);5,8;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-90df-5e24a81d5ddd;08.11.2026 03:48;U-PROT;Urin Protein (Streifen);360,0;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-90df-5e24a81d5ddd;08.11.2026 03:48;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8343-27d754463427;22.11.2026 06:22;U-BIL;Urin Bilirubin (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8343-27d754463427;22.11.2026 06:22;U-GLU;Urin Glukose (Streifen);0,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8343-27d754463427;22.11.2026 06:22;U-KET;Urin Ketone (Streifen);14,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8343-27d754463427;22.11.2026 06:22;U-PH;Urin pH (Streifen);6,9;pH
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8343-27d754463427;22.11.2026 06:22;U-PROT;Urin Protein (Streifen);286,9;mg/dL
+6aed9210-c500-4375-b0fc-3374c40b8591;6aed9210-c500-4375-8343-27d754463427;22.11.2026 06:22;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-69e5-896b6e511e51;04.12.2026 22:11;U-BIL;Urin Bilirubin (Streifen);1,5;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-69e5-896b6e511e51;04.12.2026 22:11;U-GLU;Urin Glukose (Streifen);2,0;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-69e5-896b6e511e51;04.12.2026 22:11;U-KET;Urin Ketone (Streifen);16,8;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-69e5-896b6e511e51;04.12.2026 22:11;U-PH;Urin pH (Streifen);5,9;pH
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-69e5-896b6e511e51;04.12.2026 22:11;U-PROT;Urin Protein (Streifen);91,1;mg/dL
+080b069b-5108-46b6-ecef-6aacd3b9ef3f;080b069b-5108-46b6-69e5-896b6e511e51;04.12.2026 22:11;U-SG;Urin spez. Gewicht (Streifen);1,0;{nominal}

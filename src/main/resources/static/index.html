@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab data pipeline · HL7 v2 → FHIR → OMOP</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <div>
+    <h1>Lab data pipeline</h1>
+    <p class="lede">HL7 v2 and POCT exports, mapped to FHIR R4 with LOINC, loaded into HAPI FHIR and transformed to OMOP CDM 5.4. Synthetic patients from Synthea.</p>
+  </div>
+  <p class="run" id="run" role="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="run-text">Connecting…</span></p>
+</header>
+
+<main id="main" hidden>
+  <ol class="flow" aria-label="Pipeline stages">
+    <li>
+      <span class="stage">1 · Source</span>
+      <strong id="k-messages">–</strong>
+      <span class="sub" id="k-messages-sub"></span>
+    </li>
+    <li>
+      <span class="stage">2 · FHIR</span>
+      <strong id="k-resources">–</strong>
+      <span class="sub">resources in HAPI FHIR</span>
+    </li>
+    <li>
+      <span class="stage">3 · OMOP</span>
+      <strong id="k-measurements">–</strong>
+      <span class="sub" id="k-omop-sub"></span>
+    </li>
+    <li>
+      <span class="stage">Terminology</span>
+      <strong id="k-mapped">–</strong>
+      <span class="sub" id="k-mapped-sub"></span>
+    </li>
+  </ol>
+
+  <section class="panel wide" aria-labelledby="h-volume">
+    <h2 id="h-volume">Lab measurements per month</h2>
+    <p class="note" id="volume-note"></p>
+    <div class="chart" id="volume-chart"></div>
+    <details><summary>Table</summary><div id="volume-table"></div></details>
+  </section>
+
+  <section class="panel" aria-labelledby="h-dist">
+    <div class="panel-head">
+      <h2 id="h-dist">Value distribution</h2>
+      <label class="picker">Measurement
+        <select id="dist-select"></select>
+      </label>
+    </div>
+    <p class="note" id="dist-note"></p>
+    <div class="chart" id="dist-chart"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-cohorts">
+    <h2 id="h-cohorts">Example cohorts</h2>
+    <p class="note">Patients by their latest result, as an OMOP cohort query would select them.</p>
+    <div id="cohorts" class="cohorts"></div>
+  </section>
+
+  <section class="panel wide" aria-labelledby="h-measurements">
+    <h2 id="h-measurements">Measurements by OMOP concept</h2>
+    <div class="scroll"><table id="measurements"></table></div>
+  </section>
+
+  <section class="panel wide" aria-labelledby="h-terms">
+    <h2 id="h-terms">Terminology mapping</h2>
+    <p class="note">Local codes of the laboratory (LIS) and point-of-care (POCT) systems, the LOINC code the pipeline added, and the OMOP standard concept it resolved to.</p>
+    <div class="scroll"><table id="terminology"></table></div>
+  </section>
+</main>
+
+<div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+<footer>
+  <a href="https://github.com/yasssssssserrr/hl7v2-fhir-omop-pipeline">Source and architecture</a>
+  · <a href="/api/dashboard">JSON</a>
+</footer>
+</body>
+</html>

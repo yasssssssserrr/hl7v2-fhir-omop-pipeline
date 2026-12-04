@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    name: Build and test (Java)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+      - run: ./mvnw -B verify
+
+  compose:
+    name: Docker Compose (end to end)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker compose up --build --detach
+      - name: The pipeline loads HAPI FHIR and builds the OMOP tables
+        run: |
+          for i in $(seq 120); do
+            state=$(curl -sf http://localhost:8090/api/status | jq -r .state || echo DOWN)
+            echo "$state"
+            [ "$state" = DONE ] && break
+            [ "$state" = FAILED ] && exit 1
+            sleep 5
+          done
+          curl -sf http://localhost:8090/api/status | tee status.json
+          jq -e '.state == "DONE" and .rejectedMessages == 0 and .omop.unmappedMeasurements == 0' status.json
+      - name: FHIR holds the mapped resources with LOINC codes
+        run: |
+          fhir=http://localhost:8080/fhir
+          patients=$(curl -sf "$fhir/Patient?_summary=count" | jq .total)
+          hba1c=$(curl -sf "$fhir/Observation?code=http://loinc.org%7C4548-4&_summary=count" | jq .total)
+          echo "patients=$patients hba1c=$hba1c"
+          jq -e --argjson p "$patients" '.omop.persons == $p' status.json
+          [ "$hba1c" -gt 0 ]
+      - name: The dashboard answers from OMOP
+        run: |
+          curl -sf http://localhost:8090/api/dashboard | tee dashboard.json | head -c 600; echo
+          jq -e '.totals.mappedShare == 1 and (.measurements | length) == 21' dashboard.json
+      - name: Screenshot the dashboard
+        run: google-chrome --headless=new --disable-gpu --hide-scrollbars --window-size=1280,2200 --virtual-time-budget=15000 --screenshot=dashboard.png http://localhost:8090/
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dashboard-screenshot
+          path: dashboard.png
+      - if: failure()
+        run: docker compose logs

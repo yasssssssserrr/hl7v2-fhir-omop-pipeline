@@ -1,0 +1,12 @@
+server:
+  port: 8090
+
+pipeline:
+  # HAPI FHIR R4 base URL; override with PIPELINE_FHIR_BASE_URL
+  fhir-base-url: http://localhost:8080/fhir
+  # folder with hl7v2/messages.hl7 and poct/urine-strip.csv
+  data-dir: data
+  # OMOP CDM database file, rebuilt on every run
+  duckdb-path: target/omop.duckdb
+  # run the pipeline when the application starts
+  run-on-startup: true

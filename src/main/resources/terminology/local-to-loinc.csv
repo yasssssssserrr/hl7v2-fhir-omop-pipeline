@@ -1,0 +1,22 @@
+source,local_code,local_display,loinc,ucum
+LIS,GLU-B,Glukose (Vollblut),2339-0,mg/dL
+LIS,CREA-B,Kreatinin (Vollblut),38483-4,mg/dL
+LIS,BUN-B,Harnstoff-N (Vollblut),6299-2,mg/dL
+LIS,NA-B,Natrium (Vollblut),2947-0,mmol/L
+LIS,K-B,Kalium (Vollblut),6298-4,mmol/L
+LIS,CL-B,Chlorid (Vollblut),2069-3,mmol/L
+LIS,CO2-B,CO2 gesamt (Vollblut),20565-8,mmol/L
+LIS,CA-B,Calcium (Vollblut),49765-1,mg/dL
+LIS,EGFR,eGFR (MDRD),33914-3,mL/min/{1.73_m2}
+LIS,CHOL,Cholesterin gesamt,2093-3,mg/dL
+LIS,TRIG,Triglyceride,2571-8,mg/dL
+LIS,HDL,HDL-Cholesterin,2085-9,mg/dL
+LIS,LDL,LDL-Cholesterin (direkt),18262-6,mg/dL
+LIS,HBA1C,HbA1c,4548-4,%
+LIS,UACR,Albumin/Kreatinin-Quotient (Urin),14959-1,mg/g
+POCT,U-SG,Urin spez. Gewicht (Streifen),5811-5,1
+POCT,U-PROT,Urin Protein (Streifen),5804-0,mg/dL
+POCT,U-PH,Urin pH (Streifen),5803-2,[pH]
+POCT,U-GLU,Urin Glukose (Streifen),5792-7,mg/dL
+POCT,U-KET,Urin Ketone (Streifen),5797-6,mg/dL
+POCT,U-BIL,Urin Bilirubin (Streifen),20505-4,mg/dL

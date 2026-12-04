@@ -1,0 +1,19 @@
+# docker compose up --build
+#   pipeline  http://localhost:8090       (dashboard; runs v2/CSV -> FHIR -> OMOP on start)
+#   fhir      http://localhost:8080/fhir  (HAPI FHIR R4, open, filled by the pipeline)
+name: hl7v2-fhir-omop-pipeline
+
+services:
+  fhir:
+    image: hapiproject/hapi:v9.0.0-1
+    ports:
+      - "8080:8080"
+
+  pipeline:
+    build: .
+    environment:
+      PIPELINE_FHIR_BASE_URL: http://fhir:8080/fhir
+    ports:
+      - "8090:8090"
+    depends_on:
+      - fhir
