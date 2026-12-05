@@ -1,4 +1,4 @@
-FROM eclipse-temurin:17-jdk-noble AS build
+FROM eclipse-temurin:24-jdk-noble AS build
 WORKDIR /src
 COPY .mvn/ .mvn/
 COPY mvnw pom.xml ./
@@ -7,7 +7,7 @@ COPY src/ src/
 # the tests run in CI
 RUN ./mvnw -B -q package -DskipTests
 
-FROM eclipse-temurin:17-jre-noble
+FROM eclipse-temurin:24-jre-noble
 RUN useradd --system --create-home pipeline
 USER pipeline
 WORKDIR /home/pipeline
