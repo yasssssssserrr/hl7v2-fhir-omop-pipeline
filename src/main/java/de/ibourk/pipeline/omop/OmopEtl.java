@@ -24,14 +24,16 @@ import org.hl7.fhir.r4.model.Coding;
 import org.hl7.fhir.r4.model.Encounter;
 import org.hl7.fhir.r4.model.Enumerations.AdministrativeGender;
 import org.hl7.fhir.r4.model.Observation;
+import org.hl7.fhir.r4.model.Organization;
 import org.hl7.fhir.r4.model.Patient;
 import org.hl7.fhir.r4.model.Quantity;
 import org.hl7.fhir.r4.model.Reference;
 import org.hl7.fhir.r4.model.Resource;
 
 /**
- * Rebuilds the OMOP CDM 5.4 tables from FHIR Patients, Encounters and lab Observations. Integer ids follow the
- * order of the FHIR ids, so the same input gives the same tables.
+ * Rebuilds the OMOP CDM 5.4 tables from FHIR Organizations (care sites), Patients, Encounters and lab
+ * Observations. Integer ids follow the order of the FHIR ids, so the same input gives the same tables, and a run
+ * that fails leaves the previous tables untouched (one transaction).
  */
 public final class OmopEtl {
 
@@ -42,26 +44,27 @@ public final class OmopEtl {
     public static final int EMERGENCY_VISIT = 9203;
     public static final int EHR = 32817;
     private static final List<String> TABLES =
-            List.of("measurement", "visit_occurrence", "observation_period", "person", "concept");
+            List.of("measurement", "visit_occurrence", "observation_period", "person", "care_site", "concept");
 
     /** Rows written per table, and measurements without a standard concept. */
-    public record Counts(int persons, int visits, int measurements, int unmappedMeasurements) {}
+    public record Counts(int careSites, int persons, int visits, int measurements, int unmappedMeasurements) {}
 
     private OmopEtl() {}
 
-    public static Counts rebuild(Connection db, List<Patient> patients, List<Encounter> encounters,
-            List<Observation> observations) throws SQLException {
+    public static Counts rebuild(Connection db, List<Organization> organizations, List<Patient> patients,
+            List<Encounter> encounters, List<Observation> observations) throws SQLException {
         boolean autoCommit = db.getAutoCommit();
         db.setAutoCommit(false);
         try {
             createSchema(db);
             Map<String, Integer> loincConcepts = loincConcepts(db);
-            Map<String, Integer> persons = persons(db, patients);
-            Map<String, Integer> visits = visits(db, encounters, persons);
+            Map<String, Integer> careSites = careSites(db, organizations);
+            Map<String, Integer> persons = persons(db, patients, careSites);
+            Map<String, Integer> visits = visits(db, encounters, persons, careSites);
             int[] measured = measurements(db, observations, persons, visits, loincConcepts);
             observationPeriods(db);
             db.commit();
-            return new Counts(persons.size(), visits.size(), measured[0], measured[1]);
+            return new Counts(careSites.size(), persons.size(), visits.size(), measured[0], measured[1]);
         } catch (SQLException | RuntimeException e) {
             db.rollback();
             throw e;
@@ -103,11 +106,30 @@ public final class OmopEtl {
         return concepts;
     }
 
-    private static Map<String, Integer> persons(Connection db, List<Patient> patients) throws SQLException {
+    /** One care site per hospital; the source value is the hospital id. */
+    private static Map<String, Integer> careSites(Connection db, List<Organization> organizations) throws SQLException {
+        Map<String, Integer> ids = new HashMap<>();
+        try (PreparedStatement ps = db.prepareStatement(
+                "INSERT INTO care_site (care_site_id, care_site_name, care_site_source_value) VALUES (?, ?, ?)")) {
+            for (Organization organization : sortedById(organizations)) {
+                int id = ids.size() + 1;
+                ps.setInt(1, id);
+                ps.setString(2, organization.getName());
+                ps.setString(3, organization.getIdElement().getIdPart());
+                ps.addBatch();
+                ids.put(organization.getIdElement().getIdPart(), id);
+            }
+            ps.executeBatch();
+        }
+        return ids;
+    }
+
+    private static Map<String, Integer> persons(Connection db, List<Patient> patients, Map<String, Integer> careSites)
+            throws SQLException {
         Map<String, Integer> ids = new HashMap<>();
         try (PreparedStatement ps = db.prepareStatement("INSERT INTO person (person_id, gender_concept_id, year_of_birth, "
                 + "month_of_birth, day_of_birth, birth_datetime, race_concept_id, ethnicity_concept_id, person_source_value, "
-                + "gender_source_value) VALUES (?, ?, ?, ?, ?, ?, 0, 0, ?, ?)")) {
+                + "gender_source_value, care_site_id) VALUES (?, ?, ?, ?, ?, ?, 0, 0, ?, ?, ?)")) {
             for (Patient patient : sortedById(patients)) {
                 if (!patient.hasBirthDate()) continue; // year_of_birth is required in OMOP
                 int id = ids.size() + 1;
@@ -120,6 +142,7 @@ public final class OmopEtl {
                 ps.setTimestamp(6, Timestamp.valueOf(LocalDateTime.of(birth.getYear(), birth.getMonth() + 1, birth.getDay(), 0, 0)));
                 ps.setString(7, patient.getIdElement().getIdPart());
                 ps.setString(8, patient.hasGender() ? patient.getGender().toCode() : null);
+                setInt(ps, 9, careSites.get(idOf(patient.getManagingOrganization())));
                 ps.addBatch();
                 ids.put(patient.getIdElement().getIdPart(), id);
             }
@@ -134,12 +157,12 @@ public final class OmopEtl {
         return 0;
     }
 
-    private static Map<String, Integer> visits(Connection db, List<Encounter> encounters, Map<String, Integer> persons)
-            throws SQLException {
+    private static Map<String, Integer> visits(Connection db, List<Encounter> encounters, Map<String, Integer> persons,
+            Map<String, Integer> careSites) throws SQLException {
         Map<String, Integer> ids = new HashMap<>();
         try (PreparedStatement ps = db.prepareStatement("INSERT INTO visit_occurrence (visit_occurrence_id, person_id, "
                 + "visit_concept_id, visit_start_date, visit_start_datetime, visit_end_date, visit_end_datetime, "
-                + "visit_type_concept_id, visit_source_value) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)")) {
+                + "visit_type_concept_id, visit_source_value, care_site_id) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")) {
             for (Encounter encounter : sortedById(encounters)) {
                 Integer person = persons.get(idOf(encounter.getSubject()));
                 if (person == null || !encounter.getPeriod().hasStart()) continue;
@@ -157,6 +180,7 @@ public final class OmopEtl {
                 ps.setTimestamp(7, Timestamp.valueOf(end));
                 ps.setInt(8, EHR);
                 ps.setString(9, visitClass);
+                setInt(ps, 10, careSites.get(idOf(encounter.getServiceProvider())));
                 ps.addBatch();
                 ids.put(encounter.getIdElement().getIdPart(), id);
             }
@@ -202,7 +226,7 @@ public final class OmopEtl {
                 setDouble(ps, 8, range != null && range.hasLow() ? range.getLow().getValue().doubleValue() : null);
                 setDouble(ps, 9, range != null && range.hasHigh() ? range.getHigh().getValue().doubleValue() : null);
                 if (visit == null) ps.setNull(10, Types.INTEGER); else ps.setInt(10, visit);
-                ps.setString(11, code(observation, false));
+                ps.setString(11, sourceValue(observation));
                 ps.setString(12, quantity == null ? null : quantity.getUnit());
                 ps.setString(13, quantity == null ? observation.getValue().primitiveValue() : quantity.getValue().toPlainString());
                 ps.addBatch();
@@ -233,12 +257,24 @@ public final class OmopEtl {
                 .findFirst().orElse(null);
     }
 
+    /** The local code with its hospital and source system, {@code nord/LIS/HBA1C}, so it stays traceable. */
+    private static String sourceValue(Observation observation) {
+        return observation.getCode().getCoding().stream()
+                .map(c -> LoincMap.sourceValue(c.getSystem(), c.getCode()))
+                .filter(java.util.Objects::nonNull)
+                .findFirst().orElse(code(observation, false));
+    }
+
     private static String idOf(Reference reference) {
-        return reference.getReferenceElement().getIdPart();
+        return reference == null ? null : reference.getReferenceElement().getIdPart();
     }
 
     private static LocalDateTime utc(java.util.Date date) {
         return date.toInstant().atOffset(ZoneOffset.UTC).toLocalDateTime();
+    }
+
+    private static void setInt(PreparedStatement ps, int index, Integer value) throws SQLException {
+        if (value == null) ps.setNull(index, Types.INTEGER); else ps.setInt(index, value);
     }
 
     private static void setDouble(PreparedStatement ps, int index, Double value) throws SQLException {

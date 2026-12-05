@@ -3,6 +3,7 @@ package de.ibourk.pipeline;
 import ca.uhn.fhir.context.FhirContext;
 import de.ibourk.pipeline.fhir.FhirServer;
 import de.ibourk.pipeline.omop.OmopDatabase;
+import de.ibourk.pipeline.quality.LabRules;
 import de.ibourk.pipeline.terminology.LoincMap;
 import java.nio.file.Path;
 import org.springframework.boot.SpringApplication;
@@ -31,6 +32,11 @@ public class PipelineApplication {
     @Bean
     LoincMap loincMap() {
         return LoincMap.load();
+    }
+
+    @Bean
+    LabRules labRules() {
+        return LabRules.load();
     }
 
     @Bean(destroyMethod = "close")

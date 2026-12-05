@@ -11,7 +11,7 @@
 <header class="masthead">
   <div>
     <h1>Lab data pipeline</h1>
-    <p class="lede">HL7 v2 and POCT exports, mapped to FHIR R4 with LOINC, loaded into HAPI FHIR and transformed to OMOP CDM 5.4. Synthetic patients from Synthea.</p>
+    <p class="lede">HL7 v2 messages and POCT exports from two hospitals, validated, mapped to FHIR R4 with LOINC, loaded into HAPI FHIR and transformed to OMOP CDM 5.4. Synthetic patients from Synthea.</p>
   </div>
   <p class="run" id="run" role="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="run-text">Connecting…</span></p>
 </header>
@@ -24,12 +24,17 @@
       <span class="sub" id="k-messages-sub"></span>
     </li>
     <li>
-      <span class="stage">2 · FHIR</span>
+      <span class="stage">2 · Validation</span>
+      <strong id="k-loaded">–</strong>
+      <span class="sub" id="k-loaded-sub"></span>
+    </li>
+    <li>
+      <span class="stage">3 · FHIR</span>
       <strong id="k-resources">–</strong>
       <span class="sub">resources in HAPI FHIR</span>
     </li>
     <li>
-      <span class="stage">3 · OMOP</span>
+      <span class="stage">4 · OMOP</span>
       <strong id="k-measurements">–</strong>
       <span class="sub" id="k-omop-sub"></span>
     </li>
@@ -39,6 +44,19 @@
       <span class="sub" id="k-mapped-sub"></span>
     </li>
   </ol>
+
+  <section class="panel" aria-labelledby="h-quality">
+    <h2 id="h-quality">Data quality</h2>
+    <p class="note">Every message and CSV row is checked before it reaches FHIR. A technical error rejects the record; an implausible value is loaded unchanged and flagged.</p>
+    <dl class="outcomes" id="outcomes"></dl>
+    <div class="scroll"><table id="issues"></table></div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-hospitals">
+    <h2 id="h-hospitals">Hospitals</h2>
+    <p class="note">Each hospital has its own local codes, record numbers and time zone. Coverage is the share of its measurements with a standard concept.</p>
+    <div class="scroll"><table id="hospitals"></table></div>
+  </section>
 
   <section class="panel wide" aria-labelledby="h-volume">
     <h2 id="h-volume">Lab measurements per month</h2>
@@ -69,9 +87,15 @@
     <div class="scroll"><table id="measurements"></table></div>
   </section>
 
+  <section class="panel wide" aria-labelledby="h-review">
+    <h2 id="h-review">Codes awaiting review</h2>
+    <p class="note">Local codes that reached OMOP without a standard concept (concept 0). Their results are in FHIR with the local code. A terminologist approves a proposed mapping by setting its status to APPROVED in <code>terminology/local-to-loinc.csv</code>; the change is reviewed like code and applies on the next run.</p>
+    <div class="scroll" id="review"></div>
+  </section>
+
   <section class="panel wide" aria-labelledby="h-terms">
     <h2 id="h-terms">Terminology mapping</h2>
-    <p class="note">Local codes of the laboratory (LIS) and point-of-care (POCT) systems, the LOINC code the pipeline added, and the OMOP standard concept it resolved to.</p>
+    <p class="note">Local codes per hospital and source system (laboratory LIS, point-of-care POCT), the status and version of their mapping, the LOINC code the pipeline added, and the OMOP standard concept it resolved to.</p>
     <div class="scroll"><table id="terminology"></table></div>
   </section>
 </main>

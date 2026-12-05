@@ -34,7 +34,10 @@ jobs:
             sleep 5
           done
           curl -sf http://localhost:8090/api/status | tee status.json
-          jq -e '.state == "DONE" and .rejectedMessages == 0 and .omop.unmappedMeasurements == 0' status.json
+          # both hospitals; the 34 rejects are Synthea's eGFR results in mL/min, the 11 unmapped results wait for the
+          # pending mapping of Klinikum Süd's ACR-U (see the README)
+          jq -e '.state == "DONE" and .hospitals == ["nord", "sued"] and .quality.rejected == 34
+                 and .omop.careSites == 2 and .omop.unmappedMeasurements == 11' status.json
       - name: FHIR holds the mapped resources with LOINC codes
         run: |
           fhir=http://localhost:8080/fhir
@@ -46,9 +49,11 @@ jobs:
       - name: The dashboard answers from OMOP
         run: |
           curl -sf http://localhost:8090/api/dashboard | tee dashboard.json | head -c 600; echo
-          jq -e '.totals.mappedShare == 1 and (.measurements | length) == 21' dashboard.json
+          jq -e '(.measurements | length) == 21 and (.hospitals | length) == 2
+                 and ([.terminology[] | select(.conceptId == 0) | .localCode] == ["ACR-U"])
+                 and (.quality.issues | map(.code) | sort) == ["IMPLAUSIBLE_VALUE", "UNIT_INCOMPATIBLE"]' dashboard.json
       - name: Screenshot the dashboard
-        run: google-chrome --headless=new --disable-gpu --hide-scrollbars --window-size=1280,2200 --virtual-time-budget=15000 --screenshot=dashboard.png http://localhost:8090/
+        run: google-chrome --headless=new --disable-gpu --hide-scrollbars --window-size=1280,2600 --virtual-time-budget=15000 --screenshot=dashboard.png http://localhost:8090/
       - uses: actions/upload-artifact@v7
         with:
           name: dashboard-screenshot

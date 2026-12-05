@@ -3,7 +3,7 @@
 const STATE_TEXT = {
   IDLE: "Not started",
   WAITING_FOR_FHIR: "Waiting for HAPI FHIR…",
-  LOADING: "Loading into FHIR…",
+  LOADING: "Validating and loading into FHIR…",
   TRANSFORMING: "Building OMOP tables…",
   DONE: "Pipeline finished",
   FAILED: "Pipeline failed",
@@ -151,15 +151,55 @@ function cells(values) {
 
 function renderFlow(status, dashboard) {
   const { totals } = dashboard;
-  document.getElementById("k-messages").textContent = fmt.format(status.messages + status.poctRows);
+  const q = status.quality;
+  const hospitals = status.hospitals.length;
+  document.getElementById("k-messages").textContent = fmt.format(q.records);
   document.getElementById("k-messages-sub").textContent =
-    `${fmt.format(status.messages)} HL7 v2 messages (${fmt.format(status.rejectedMessages)} rejected), ${fmt.format(status.poctRows)} POCT rows`;
+    `${fmt.format(status.messages)} HL7 v2 messages and ${fmt.format(status.poctRows)} POCT rows from ${hospitals} hospital${hospitals === 1 ? "" : "s"}`;
+  document.getElementById("k-loaded").textContent = fmt.format(q.valid + q.warnings);
+  document.getElementById("k-loaded-sub").textContent =
+    `records loaded, ${fmt.format(q.warnings)} with warnings; ${fmt.format(q.rejected)} rejected`;
   document.getElementById("k-resources").textContent = fmt.format(status.resourcesLoaded);
   document.getElementById("k-measurements").textContent = fmt.format(totals.measurements);
   document.getElementById("k-omop-sub").textContent =
     `measurements for ${fmt.format(totals.persons)} persons in ${fmt.format(totals.visits)} visits`;
   document.getElementById("k-mapped").textContent = `${(totals.mappedShare * 100).toFixed(1)} %`;
   document.getElementById("k-mapped-sub").textContent = `of measurements have a standard concept (${totals.concepts} LOINC concepts)`;
+}
+
+function renderQuality(quality) {
+  const outcomes = [["Valid", quality.valid], ["Loaded with warnings", quality.warnings], ["Rejected", quality.rejected]];
+  document.getElementById("outcomes").replaceChildren(...outcomes.map(([label, count]) =>
+    el("div", {}, el("dt", {}, label), el("dd", {}, fmt.format(count),
+      el("span", { class: "of" }, ` ${quality.records ? Math.round((count / quality.records) * 1000) / 10 : 0} %`)))));
+  table(document.getElementById("issues"), [["Finding"], ["Outcome"], ["Records", "num"], ["Example"]],
+    quality.issues.map((i) => el("tr", {}, ...cells([
+      [el("code", {}, i.code)], [i.severity === "REJECTED" ? "rejected" : "warning"],
+      [fmt.format(i.records), "num"], [i.example]]))));
+}
+
+function renderHospitals(hospitals) {
+  table(document.getElementById("hospitals"),
+    [["Hospital"], ["Persons", "num"], ["Visits", "num"], ["Measurements", "num"], ["Codes mapped", "num"], ["Coverage", "num"]],
+    hospitals.map((h) => el("tr", {}, ...cells([
+      [h.name], [fmt.format(h.persons), "num"], [fmt.format(h.visits), "num"], [fmt.format(h.measurements), "num"],
+      [`${h.mappedCodes} of ${h.codes}`, "num"], [`${(h.mappedShare * 100).toFixed(1)} %`, "num"]]))));
+}
+
+function renderReview(terminology) {
+  const waiting = terminology.filter((t) => t.conceptId === 0);
+  const target = document.getElementById("review");
+  if (!waiting.length) {
+    target.replaceChildren(el("p", { class: "note" }, "No codes are waiting: every local code has a standard concept."));
+    return;
+  }
+  const review = el("table");
+  table(review, [["Hospital"], ["Source"], ["Local code"], ["Local name"], ["Status"], ["Proposed LOINC"], ["Measurements", "num"]],
+    waiting.map((t) => el("tr", {}, ...cells([
+      [t.hospital], [t.source], [el("code", {}, t.localCode)], [t.localName],
+      [el("span", { class: "unmapped" }, t.status.toLowerCase())],
+      [t.proposedLoinc ? el("code", {}, t.proposedLoinc) : "–"], [fmt.format(t.measurements), "num"]]))));
+  target.replaceChildren(review);
 }
 
 function renderVolume(dashboard) {
@@ -238,9 +278,10 @@ function renderCohorts(cohorts) {
 
 function renderTerminology(terminology) {
   table(document.getElementById("terminology"),
-    [["Source"], ["Local code"], ["Local name"], ["LOINC"], ["OMOP concept"], ["Measurements", "num"]],
+    [["Hospital"], ["Source"], ["Local code"], ["Local name"], ["Status"], ["LOINC"], ["OMOP concept"], ["Measurements", "num"]],
     terminology.map((t) => el("tr", {}, ...cells([
-      [t.source], [el("code", {}, t.localCode)], [t.localName],
+      [t.hospital], [t.source], [el("code", {}, t.localCode)], [t.localName],
+      [t.version ? `${t.status.toLowerCase()}, v${t.version}` : t.status.toLowerCase()],
       [t.loinc ? el("code", {}, t.loinc) : el("span", { class: "unmapped" }, "not mapped")],
       [t.conceptId ? `${t.conceptName} (${t.conceptId})` : "0"],
       [fmt.format(t.measurements), "num"]]))));
@@ -260,9 +301,12 @@ async function main() {
   const dashboard = await getJson("/api/dashboard");
   document.getElementById("main").hidden = false;
   renderFlow(status, dashboard);
+  renderQuality(dashboard.quality);
+  renderHospitals(dashboard.hospitals);
   renderVolume(dashboard);
   renderCohorts(dashboard.cohorts);
   renderMeasurements(dashboard.measurements);
+  renderReview(dashboard.terminology);
   renderTerminology(dashboard.terminology);
 }
 

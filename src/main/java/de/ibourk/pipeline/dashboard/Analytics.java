@@ -8,9 +8,6 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
-import java.util.function.Function;
-import java.util.stream.Collectors;
 import org.springframework.stereotype.Component;
 
 /** The dashboard's questions, answered with SQL on the OMOP tables. */
@@ -29,14 +26,27 @@ public class Analytics {
     public record MeasurementSummary(int conceptId, String loinc, String name, long measurements, long persons,
             Double median, String unit) {}
 
-    public record TermMapping(String source, String localCode, String localName, String loinc, int conceptId,
-            String conceptName, long measurements) {}
+    /**
+     * A local code as it occurs in OMOP, with its row in the mapping table. {@code status} is the row's status, or
+     * {@code UNMAPPED} when the table has no row; {@code proposedLoinc} is the LOINC of a row that is not approved.
+     */
+    public record TermMapping(String hospital, String source, String localCode, String localName, String status,
+            Integer version, String loinc, String proposedLoinc, int conceptId, String conceptName, long measurements) {}
+
+    /** Per hospital: its measurements and local codes, and how many of them reached a standard concept. */
+    public record HospitalSummary(String hospital, String name, long persons, long visits, long measurements,
+            double mappedShare, long codes, long mappedCodes) {}
+
+    public record IssueCount(String code, String severity, String category, long records, String example) {}
+
+    /** Source records by validation outcome, and the most frequent findings. */
+    public record Quality(long records, long valid, long warnings, long rejected, List<IssueCount> issues) {}
 
     /** Persons whose latest value of a measurement meets a threshold, out of all persons with a value. */
     public record Cohort(String name, String definition, long persons, long measuredPersons) {}
 
-    public record Dashboard(Totals totals, List<Month> months, List<MeasurementSummary> measurements,
-            List<TermMapping> terminology, List<Cohort> cohorts) {}
+    public record Dashboard(Totals totals, Quality quality, List<HospitalSummary> hospitals, List<Month> months,
+            List<MeasurementSummary> measurements, List<TermMapping> terminology, List<Cohort> cohorts) {}
 
     public record Bin(double from, double to, long count) {}
 
@@ -53,7 +63,7 @@ public class Analytics {
 
     public Dashboard dashboard() throws SQLException {
         try (Connection db = omop.connect()) {
-            return new Dashboard(totals(db), months(db), measurements(db), terminology(db), List.of(
+            return new Dashboard(totals(db), quality(db), hospitals(db), months(db), measurements(db), terminology(db), List.of(
                     cohort(db, "HbA1c ≥ 6.5 %",
                             "Latest HbA1c (LOINC 4548-4) at or above 6.5 %, the ADA diagnostic threshold for diabetes",
                             HBA1C, "value_as_number >= 6.5"),
@@ -94,22 +104,62 @@ public class Analytics {
                 rs.getLong(5), (Double) rs.getObject(6), rs.getString(7)));
     }
 
-    /** Each local code with its LOINC concept and how often it occurs; unmapped codes first. */
+    private static Quality quality(Connection db) throws SQLException {
+        List<IssueCount> issues = list(db, """
+                SELECT code, any_value(severity), any_value(category), count(DISTINCT hospital || source || record_id),
+                       min(message)
+                FROM dq_issue GROUP BY code ORDER BY count(DISTINCT hospital || source || record_id) DESC, code
+                LIMIT 10
+                """, rs -> new IssueCount(rs.getString(1), rs.getString(2), rs.getString(3), rs.getLong(4),
+                rs.getString(5)));
+        return list(db, """
+                SELECT count(*), count(*) FILTER (WHERE outcome = 'VALID'), count(*) FILTER (WHERE outcome = 'WARNING'),
+                       count(*) FILTER (WHERE outcome = 'REJECTED')
+                FROM dq_record
+                """, rs -> new Quality(rs.getLong(1), rs.getLong(2), rs.getLong(3), rs.getLong(4), issues)).get(0);
+    }
+
+    private static List<HospitalSummary> hospitals(Connection db) throws SQLException {
+        return list(db, """
+                SELECT cs.care_site_source_value, cs.care_site_name,
+                       (SELECT count(*) FROM person p WHERE p.care_site_id = cs.care_site_id),
+                       count(DISTINCT v.visit_occurrence_id),
+                       count(m.measurement_id),
+                       coalesce(avg(CASE WHEN m.measurement_concept_id <> 0 THEN 1.0 ELSE 0.0 END)
+                                FILTER (WHERE m.measurement_id IS NOT NULL), 0),
+                       count(DISTINCT m.measurement_source_value),
+                       count(DISTINCT m.measurement_source_value) FILTER (WHERE m.measurement_concept_id <> 0)
+                FROM care_site cs
+                LEFT JOIN visit_occurrence v ON v.care_site_id = cs.care_site_id
+                LEFT JOIN measurement m ON m.visit_occurrence_id = v.visit_occurrence_id
+                GROUP BY cs.care_site_id, cs.care_site_source_value, cs.care_site_name
+                ORDER BY cs.care_site_source_value
+                """, rs -> new HospitalSummary(rs.getString(1), rs.getString(2), rs.getLong(3), rs.getLong(4),
+                rs.getLong(5), rs.getDouble(6), rs.getLong(7), rs.getLong(8)));
+    }
+
+    /** Each local code of each hospital with its mapping status and concept; codes without a concept first. */
     private List<TermMapping> terminology(Connection db) throws SQLException {
-        // shortcut: OMOP keeps only the local code, so the source system and name are looked up by code alone; this
-        // assumes local codes are unique across source systems, which the mapping table currently guarantees
-        Map<String, LoincMap.Entry> byCode = terminology.entries().stream()
-                .collect(Collectors.toMap(LoincMap.Entry::localCode, Function.identity(), (a, b) -> a));
         return list(db, """
                 SELECT m.measurement_source_value, c.concept_code, m.measurement_concept_id, c.concept_name, count(*)
                 FROM measurement m LEFT JOIN concept c ON c.concept_id = m.measurement_concept_id
                 GROUP BY m.measurement_source_value, c.concept_code, m.measurement_concept_id, c.concept_name
-                ORDER BY m.measurement_concept_id = 0 DESC, count(*) DESC, m.measurement_source_value
+                ORDER BY m.measurement_concept_id = 0 DESC, m.measurement_source_value
                 """, rs -> {
-                    LoincMap.Entry entry = byCode.get(rs.getString(1));
-                    return new TermMapping(entry == null ? null : entry.source(), rs.getString(1),
-                            entry == null ? null : entry.localDisplay(), rs.getString(2), rs.getInt(3),
-                            rs.getString(4), rs.getLong(5));
+                    // measurement_source_value is hospital/source/code (OmopEtl)
+                    String[] parts = String.valueOf(rs.getString(1)).split("/", 3);
+                    String hospital = parts.length == 3 ? parts[0] : null;
+                    String source = parts.length == 3 ? parts[1] : null;
+                    String code = parts[parts.length - 1];
+                    var entry = hospital == null ? java.util.Optional.<LoincMap.Entry>empty()
+                            : terminology.lookup(hospital, source, code);
+                    return new TermMapping(hospital, source, code,
+                            entry.map(LoincMap.Entry::localDisplay).orElse(null),
+                            entry.map(e -> e.status().name()).orElse("UNMAPPED"),
+                            entry.map(LoincMap.Entry::version).orElse(null),
+                            rs.getString(2),
+                            entry.filter(e -> !e.approved()).map(LoincMap.Entry::loinc).filter(l -> !l.isBlank()).orElse(null),
+                            rs.getInt(3), rs.getString(4), rs.getLong(5));
                 });
     }
 

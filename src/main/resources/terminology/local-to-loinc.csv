@@ -1,22 +1,43 @@
-source,local_code,local_display,loinc,ucum
-LIS,GLU-B,Glukose (Vollblut),2339-0,mg/dL
-LIS,CREA-B,Kreatinin (Vollblut),38483-4,mg/dL
-LIS,BUN-B,Harnstoff-N (Vollblut),6299-2,mg/dL
-LIS,NA-B,Natrium (Vollblut),2947-0,mmol/L
-LIS,K-B,Kalium (Vollblut),6298-4,mmol/L
-LIS,CL-B,Chlorid (Vollblut),2069-3,mmol/L
-LIS,CO2-B,CO2 gesamt (Vollblut),20565-8,mmol/L
-LIS,CA-B,Calcium (Vollblut),49765-1,mg/dL
-LIS,EGFR,eGFR (MDRD),33914-3,mL/min/{1.73_m2}
-LIS,CHOL,Cholesterin gesamt,2093-3,mg/dL
-LIS,TRIG,Triglyceride,2571-8,mg/dL
-LIS,HDL,HDL-Cholesterin,2085-9,mg/dL
-LIS,LDL,LDL-Cholesterin (direkt),18262-6,mg/dL
-LIS,HBA1C,HbA1c,4548-4,%
-LIS,UACR,Albumin/Kreatinin-Quotient (Urin),14959-1,mg/g
-POCT,U-SG,Urin spez. Gewicht (Streifen),5811-5,1
-POCT,U-PROT,Urin Protein (Streifen),5804-0,mg/dL
-POCT,U-PH,Urin pH (Streifen),5803-2,[pH]
-POCT,U-GLU,Urin Glukose (Streifen),5792-7,mg/dL
-POCT,U-KET,Urin Ketone (Streifen),5797-6,mg/dL
-POCT,U-BIL,Urin Bilirubin (Streifen),20505-4,mg/dL
+hospital,source,local_code,local_display,loinc,ucum,status,version
+nord,LIS,GLU-B,Glukose (Vollblut),2339-0,mg/dL,APPROVED,1
+nord,LIS,CREA-B,Kreatinin (Vollblut),38483-4,mg/dL,APPROVED,1
+nord,LIS,BUN-B,Harnstoff-N (Vollblut),6299-2,mg/dL,APPROVED,1
+nord,LIS,NA-B,Natrium (Vollblut),2947-0,mmol/L,APPROVED,1
+nord,LIS,K-B,Kalium (Vollblut),6298-4,mmol/L,APPROVED,1
+nord,LIS,CL-B,Chlorid (Vollblut),2069-3,mmol/L,APPROVED,1
+nord,LIS,CO2-B,CO2 gesamt (Vollblut),20565-8,mmol/L,APPROVED,1
+nord,LIS,CA-B,Calcium (Vollblut),49765-1,mg/dL,APPROVED,1
+nord,LIS,EGFR,eGFR (MDRD),33914-3,mL/min/{1.73_m2},APPROVED,1
+nord,LIS,CHOL,Cholesterin gesamt,2093-3,mg/dL,APPROVED,1
+nord,LIS,TRIG,Triglyceride,2571-8,mg/dL,APPROVED,1
+nord,LIS,HDL,HDL-Cholesterin,2085-9,mg/dL,APPROVED,1
+nord,LIS,LDL,LDL-Cholesterin (direkt),18262-6,mg/dL,APPROVED,1
+nord,LIS,HBA1C,HbA1c,4548-4,%,APPROVED,1
+nord,LIS,UACR,Albumin/Kreatinin-Quotient (Urin),14959-1,mg/g,APPROVED,1
+nord,POCT,U-SG,Urin spez. Gewicht (Streifen),5811-5,1,APPROVED,1
+nord,POCT,U-PROT,Urin Protein (Streifen),5804-0,mg/dL,APPROVED,1
+nord,POCT,U-PH,Urin pH (Streifen),5803-2,[pH],APPROVED,1
+nord,POCT,U-GLU,Urin Glukose (Streifen),5792-7,mg/dL,APPROVED,1
+nord,POCT,U-KET,Urin Ketone (Streifen),5797-6,mg/dL,APPROVED,1
+nord,POCT,U-BIL,Urin Bilirubin (Streifen),20505-4,mg/dL,APPROVED,1
+sued,LIS,GLUC,Glucose i.S.,2339-0,mg/dL,APPROVED,1
+sued,LIS,KREA,Creatinin i.S.,38483-4,mg/dL,APPROVED,1
+sued,LIS,HST-N,Harnstoff-Stickstoff,6299-2,mg/dL,APPROVED,1
+sued,LIS,NA,Natrium,2947-0,mmol/L,APPROVED,1
+sued,LIS,K,Kalium,6298-4,mmol/L,APPROVED,1
+sued,LIS,CL,Chlorid,2069-3,mmol/L,APPROVED,1
+sued,LIS,CO2,Gesamt-CO2,20565-8,mmol/L,APPROVED,1
+sued,LIS,CA,Calcium,49765-1,mg/dL,APPROVED,1
+sued,LIS,GFR-MDRD,GFR nach MDRD,33914-3,mL/min/{1.73_m2},APPROVED,1
+sued,LIS,CHOL,Cholesterin,2093-3,mg/dL,APPROVED,1
+sued,LIS,TG,Triglyzeride,2571-8,mg/dL,APPROVED,1
+sued,LIS,HDL-C,HDL-Cholesterin,2085-9,mg/dL,APPROVED,1
+sued,LIS,LDL-C,LDL-Cholesterin,18262-6,mg/dL,APPROVED,1
+sued,LIS,GLYCO,Glykohämoglobin A1c,4548-4,%,APPROVED,1
+sued,LIS,ACR-U,Albumin/Creatinin im Urin,14959-1,mg/g,PENDING,1
+sued,POCT,STIX-SG,Harnstix spez. Gewicht,5811-5,1,APPROVED,1
+sued,POCT,STIX-PROT,Harnstix Eiweiß,5804-0,mg/dL,APPROVED,1
+sued,POCT,STIX-PH,Harnstix pH,5803-2,[pH],APPROVED,1
+sued,POCT,STIX-GLU,Harnstix Glucose,5792-7,mg/dL,APPROVED,1
+sued,POCT,STIX-KET,Harnstix Ketonkörper,5797-6,mg/dL,APPROVED,1
+sued,POCT,STIX-BIL,Harnstix Bilirubin,20505-4,mg/dL,APPROVED,1

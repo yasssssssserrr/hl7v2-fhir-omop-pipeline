@@ -13,6 +13,15 @@ CREATE TABLE concept (
     invalid_reason   VARCHAR
 );
 
+CREATE TABLE care_site (
+    care_site_id                  INTEGER NOT NULL PRIMARY KEY,
+    care_site_name                VARCHAR,
+    place_of_service_concept_id   INTEGER,
+    location_id                   INTEGER,
+    care_site_source_value        VARCHAR,
+    place_of_service_source_value VARCHAR
+);
+
 CREATE TABLE person (
     person_id                   INTEGER NOT NULL PRIMARY KEY,
     gender_concept_id           INTEGER NOT NULL,

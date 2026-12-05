@@ -1,5 +1,7 @@
 package de.ibourk.pipeline.ingest;
 
+import de.ibourk.pipeline.quality.LabRules;
+import de.ibourk.pipeline.quality.Validation;
 import de.ibourk.pipeline.terminology.LoincMap;
 import java.math.BigDecimal;
 import java.nio.charset.StandardCharsets;
@@ -18,12 +20,15 @@ import org.hl7.fhir.r4.model.StringType;
  * One lab result as a source system sent it, in local codes. ORU OBX segments and POCT CSV rows both become a
  * {@code LabResult} and then the same FHIR {@link Observation}.
  *
+ * @param hospital  the {@link Hospital#id()} that sent it
+ * @param patientId the hospital-scoped FHIR id of the patient
  * @param subId     tells apart results with the same code at the same time (OBX-4), or {@code null}
  * @param value     the result as sent: a number for numeric results, otherwise text
  * @param rangeLow  reference range, or {@code null}
  * @param rangeHigh reference range, or {@code null}
  */
 public record LabResult(
+        String hospital,
         String source,
         String patientId,
         String encounterId,
@@ -39,12 +44,21 @@ public record LabResult(
 
     private static final String CATEGORY_SYSTEM = "http://terminology.hl7.org/CodeSystem/observation-category";
 
-    /** Maps to a FHIR Observation, adding the LOINC coding and UCUM unit when the local code is in the table. */
+    /** Checks the value and unit against the lab rules when the local code has an approved LOINC mapping. */
+    public void check(LoincMap terminology, LabRules rules, String what, Validation validation) {
+        terminology.approved(hospital, source, localCode)
+                .ifPresent(m -> rules.check(m.loinc(), value, unit, what, validation));
+    }
+
+    /**
+     * Maps to a FHIR Observation, adding the LOINC coding and UCUM unit when the local code has an approved
+     * mapping. The local coding is always kept, so an unmapped code stays traceable.
+     */
     public Observation toObservation(LoincMap terminology) {
-        var mapping = terminology.lookup(source, localCode);
+        var mapping = terminology.approved(hospital, source, localCode);
         CodeableConcept code = new CodeableConcept().setText(localDisplay);
         mapping.ifPresent(m -> code.addCoding().setSystem(LoincMap.LOINC_SYSTEM).setCode(m.loinc()));
-        code.addCoding().setSystem(LoincMap.localSystem(source)).setCode(localCode).setDisplay(localDisplay);
+        code.addCoding().setSystem(LoincMap.localSystem(hospital, source)).setCode(localCode).setDisplay(localDisplay);
 
         Observation observation = new Observation()
                 .setStatus(status)
@@ -74,11 +88,11 @@ public record LabResult(
     }
 
     /**
-     * A name-based UUID of source, patient, time, local code and sub-ID: the same result always gets the same id,
+     * A name-based UUID of hospital, source, patient, time, local code and sub-ID: the same result always gets the same id,
      * so a corrected result replaces the earlier one and a second run creates nothing new.
      */
     String id() {
-        String name = String.join("|", source, patientId, effective.toString(), localCode);
+        String name = String.join("|", hospital, source, patientId, effective.toString(), localCode);
         if (subId != null) name += "|" + subId;
         return UUID.nameUUIDFromBytes(name.getBytes(StandardCharsets.UTF_8)).toString();
     }

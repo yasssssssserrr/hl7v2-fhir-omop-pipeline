@@ -1,0 +1,22 @@
+loinc,accepted_units,plausible_low,plausible_high
+2339-0,mg/dL mg/dl,10,1500
+38483-4,mg/dL mg/dl,0.1,30
+6299-2,mg/dL mg/dl,1,300
+2947-0,mmol/L mmol/l,100,200
+6298-4,mmol/L mmol/l,1.5,10
+2069-3,mmol/L mmol/l,60,150
+20565-8,mmol/L mmol/l,5,60
+49765-1,mg/dL mg/dl,3,20
+33914-3,mL/min/{1.73_m2},1,200
+2093-3,mg/dL mg/dl,50,1000
+2571-8,mg/dL mg/dl,10,5000
+2085-9,mg/dL mg/dl,5,200
+18262-6,mg/dL mg/dl,5,600
+4548-4,%,3,20
+14959-1,mg/g,0,5000
+5811-5,1 {nominal},1.000,1.060
+5804-0,mg/dL mg/dl,0,2000
+5803-2,[pH] pH,4,9
+5792-7,mg/dL mg/dl,0,2000
+5797-6,mg/dL mg/dl,0,200
+20505-4,mg/dL mg/dl,0,20
