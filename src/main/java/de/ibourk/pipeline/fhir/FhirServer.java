@@ -57,20 +57,25 @@ public class FhirServer {
 
     /** Every resource of a type that matches the criteria, following the server's paging links. */
     public <T extends Resource> List<T> readAll(Class<T> type, ICriterion<?>... criteria) {
-        var query = client.search().forResource(type).count(PAGE_SIZE).returnBundle(Bundle.class);
-        for (ICriterion<?> criterion : criteria) {
-            query = query.and(criterion);
-        }
+        // _offset paging, sorted by id so pages are stable: HAPI JPA 9.0 fails with HTTP 500 on its
+        // _getpages links (cached search results) once a search has more than one page
         List<T> all = new ArrayList<>();
-        Bundle page = query.execute();
         while (true) {
-            for (var entry : page.getEntry()) {
+            var query = client.search().forResource(type)
+                    .sort().ascending("_id")
+                    .count(PAGE_SIZE)
+                    .offset(all.size())
+                    .returnBundle(Bundle.class);
+            for (ICriterion<?> criterion : criteria) {
+                query = query.and(criterion);
+            }
+            List<Bundle.BundleEntryComponent> entries = query.execute().getEntry();
+            for (var entry : entries) {
                 all.add(type.cast(entry.getResource()));
             }
-            if (page.getLink(Bundle.LINK_NEXT) == null) {
+            if (entries.size() < PAGE_SIZE) {
                 return all;
             }
-            page = client.loadPage().next(page).execute();
         }
     }
 }
