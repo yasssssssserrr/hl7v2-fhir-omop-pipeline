@@ -137,9 +137,24 @@ The segment mappings follow the [HL7 Version 2 to FHIR implementation guide](htt
 | OBX-11 | `Observation.status` | `F` final, `C` corrected, `P` preliminary, otherwise `unknown` |
 | OBX-14, else OBR-7 | `Observation.effectiveDateTime` | |
 
-Every `Observation` gets the category `laboratory` and references its `Patient` and `Encounter`. POCT rows map to the same `Observation` shape.
+Every `Observation` gets the categories LOINC `26436-6` and `laboratory`, an `identifier` (type `OBI`, one identifier system per hospital, assigned by the hospital's `Organization`), and references its `Patient` and `Encounter`. POCT rows map to the same `Observation` shape.
 
 **Which message owns what.** ADT messages own `Patient` and `Encounter`; ORU messages and POCT rows only add `Observation`s. The PID and PV1 segments of an ORU are used for the references, not to update the patient. A v2 ADT carries a full snapshot of the patient and the visit, so the latest message wins: the `A03` replaces the `A01` and finishes the encounter.
+
+### MII profile conformance
+
+A numeric result with an approved mapping claims the MII core data set laboratory profile in `meta.profile`: `ObservationLab` of *KDS Laborbefund* 2026.0.3 (module laboratory). A test ([`MiiProfileTest`](../src/test/java/de/ibourk/pipeline/MiiProfileTest.java)) checks that claim with the HAPI FHIR validator and the two profile packages (`laborbefund` and its dependency `meta`, committed under `src/test/resources/mii`, so the build needs no network). It validates one Observation per hospital, source and local code, 42 in all, and asserts:
+
+- all 41 Observations of approved codes have no validation errors against `ObservationLab`;
+- the Observation of the pending code (`ACR-U`) does not claim the profile, since the profile needs a LOINC code and a UCUM quantity, and is valid R4;
+- removing a required element (the identifier, the LOINC category coding or the UCUM code) each produces an error, so the test would notice if the profile were not being applied.
+
+What this does not show:
+
+- **Only Observations are validated.** `Patient` and `Encounter` are plain R4 and are not validated against the MII person and case profiles (*Person*, *Fall*). Those need identifier types, contact levels and departments that the source messages do not carry, and their packages depend on other versions of the `meta` and German base profile packages than the laboratory module does.
+- **No terminology validation.** The test has no terminology server, so the LOINC and UCUM codes are not checked against their code systems and the validator reports them as unknown code systems (warnings). The LOINC codes were checked against Athena when the mapping table was made.
+- **Warnings remain**: the IPS value set for `Observation.code` (a preferred binding) is not loaded, and the resources have no narrative or performer.
+- It is a conformance check against one published package version, not an MII certification.
 
 **Idempotent ids.** Every resource id comes from the source data: the hospital, the medical record number, the visit number, and for observations a name-based UUID of hospital, source system, patient, time, local code and the OBX-4 sub-ID. The sub-ID keeps two results with the same code and time apart: Synthea emits some eGFR values twice in the same second, and the generator numbers them in OBX-4 as a lab system would. The loader sends `PUT` requests in transaction Bundles, so running the pipeline twice changes nothing, and a corrected result (`OBX-11 = C`) replaces the preliminary one instead of adding a second.
 
@@ -270,7 +285,7 @@ Measured on the same Synthea population (seed 42), before and after hospitals, v
 
 Not built, on purpose:
 
-- **Validation against the MII core data set profiles** (for example *KDS Laborbefund*, with the German base profiles). The resources follow the shape of the laboratory module (category `laboratory`, LOINC, UCUM quantities) but are not validated against it, so no MII conformance is claimed. The next step would be the HAPI FHIR validator with the MII and de.basisprofil packages.
+- **Validation of `Patient` and `Encounter` against the MII person and case profiles**, and of codes against a terminology server. Lab Observations are validated against `ObservationLab` (see *MII profile conformance*); the rest of the resources are plain R4.
 - **Live interfaces** (MLLP listener, message acknowledgements). The pipeline reads files; the validation outcome maps directly to an `ACK` with `AA`, `AE` or `AR`.
 - **An incremental OMOP ETL** (see *FHIR → OMOP*).
 - **A user interface for approving mappings.** Approval is a reviewed change of the mapping table.

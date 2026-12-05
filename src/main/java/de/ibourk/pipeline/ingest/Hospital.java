@@ -53,7 +53,12 @@ public record Hospital(String id, String name, String facility, ZoneId timeZone,
     }
 
     public String identifierSystem(String kind) {
-        return "http://hospital.example.org/fhir/sid/" + id + "/" + kind;
+        return identifierSystem(id, kind);
+    }
+
+    /** The identifier system of one kind of identifier of the hospital with this id. */
+    public static String identifierSystem(String hospitalId, String kind) {
+        return "http://hospital.example.org/fhir/sid/" + hospitalId + "/" + kind;
     }
 
     /** The FHIR Organization its patients and encounters point to; the OMOP ETL makes it a care_site. */

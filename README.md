@@ -79,12 +79,12 @@ What adding the second hospital, validation and mapping status changed, on the s
 ./mvnw verify
 ```
 
-The tests cover every validation rule, the v2 and CSV mappers of both hospitals (times with and without offsets, daylight saving time, corrected and cancelled results, pending and unknown codes, repeated codes with OBX-4 sub-IDs), the mapping table and lab rules, the OMOP ETL on an in-memory DuckDB (repeated runs, corrections, removals, rollback of a failed run), the analytics queries, the HTTP endpoints, the feed generator, and a run over the whole committed feed: 1,329 records, the only rejects being the 34 eGFR messages with the wrong unit, and every reference resolving. CI also runs the Docker Compose setup end to end: it waits for the run to finish, checks the quality counts, that the FHIR server and the OMOP tables hold the same patients and that only the pending code is unmapped, and takes a screenshot of the dashboard.
+The tests cover every validation rule, the v2 and CSV mappers of both hospitals (times with and without offsets, daylight saving time, corrected and cancelled results, pending and unknown codes, repeated codes with OBX-4 sub-IDs), the mapping table and lab rules, the lab Observations against the MII laboratory profile, the OMOP ETL on an in-memory DuckDB (repeated runs, corrections, removals, rollback of a failed run), the analytics queries, the HTTP endpoints, the feed generator, and a run over the whole committed feed: 1,329 records, the only rejects being the 34 eGFR messages with the wrong unit, and every reference resolving. CI also runs the Docker Compose setup end to end: it waits for the run to finish, checks the quality counts, that the FHIR server and the OMOP tables hold the same patients and that only the pending code is unmapped, and takes a screenshot of the dashboard.
 
 ## Limits
 
 - Synthetic data only. Synthea's quirks (eGFR in the wrong unit, implausible HbA1c and creatinine values) are left in the feed for the validation to find.
-- No validation against the MII core data set profiles; the resources follow the laboratory module's shape, but no conformance is claimed.
+- Lab Observations with an approved mapping are validated against the MII laboratory profile (`ObservationLab`, KDS Laborbefund 2026.0.3) in a test. `Patient` and `Encounter` are not validated against the MII person and case profiles, and codes are not checked against a terminology server.
 - No record linkage: the same person at both hospitals is two patients.
 - The OMOP load rebuilds the tables from the FHIR server on every run instead of loading increments (idempotent and transactional, fast at this size), and covers only the tables lab data needs.
 - No authentication or TLS: the FHIR server and the dashboard are open, as is usual for a local development stack. The architecture document lists what a production deployment needs.

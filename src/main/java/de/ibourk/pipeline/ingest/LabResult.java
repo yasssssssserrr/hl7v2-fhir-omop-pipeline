@@ -43,6 +43,11 @@ public record LabResult(
         ObservationStatus status) {
 
     private static final String CATEGORY_SYSTEM = "http://terminology.hl7.org/CodeSystem/observation-category";
+    private static final String IDENTIFIER_TYPE_SYSTEM = "http://terminology.hl7.org/CodeSystem/v2-0203";
+
+    /** The MII core data set profile for a laboratory result (module laboratory, KDS Laborbefund 2026.0.3). */
+    public static final String MII_OBSERVATION_LAB =
+            "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab";
 
     /** Checks the value and unit against the lab rules when the local code has an approved LOINC mapping. */
     public void check(LoincMap terminology, LabRules rules, String what, Validation validation) {
@@ -66,7 +71,14 @@ public record LabResult(
                 .setSubject(new Reference("Patient/" + patientId))
                 .setEffective(new DateTimeType(Date.from(effective)));
         observation.setId(id());
-        observation.addCategory().addCoding().setSystem(CATEGORY_SYSTEM).setCode("laboratory");
+        var category = observation.addCategory();
+        category.addCoding().setSystem(LoincMap.LOINC_SYSTEM).setCode("26436-6");
+        category.addCoding().setSystem(CATEGORY_SYSTEM).setCode("laboratory");
+        var identifier = observation.addIdentifier()
+                .setSystem(Hospital.identifierSystem(hospital, "observation"))
+                .setValue(observation.getIdElement().getIdPart())
+                .setAssigner(new Reference("Organization/" + hospital));
+        identifier.getType().addCoding().setSystem(IDENTIFIER_TYPE_SYSTEM).setCode("OBI");
         if (encounterId != null) {
             observation.setEncounter(new Reference("Encounter/" + encounterId));
         }
@@ -76,6 +88,8 @@ public record LabResult(
             Quantity quantity = new Quantity().setValue(number).setUnit(unit);
             mapping.ifPresent(m -> quantity.setSystem(LoincMap.UCUM_SYSTEM).setCode(m.ucum()));
             observation.setValue(quantity);
+            // The profile needs a LOINC code and a UCUM quantity, so only a mapped numeric result claims it.
+            if (mapping.isPresent()) observation.getMeta().addProfile(MII_OBSERVATION_LAB);
         } else {
             observation.setValue(new StringType(value));
         }

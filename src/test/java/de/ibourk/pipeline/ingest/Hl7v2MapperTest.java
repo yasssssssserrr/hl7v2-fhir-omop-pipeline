@@ -96,7 +96,12 @@ class Hl7v2MapperTest {
         Observation hba1c = mapped.observation(0);
         assertThat(hba1c.getCode().getCoding()).extracting(Coding::getSystem, Coding::getCode).containsExactly(
                 tuple(LoincMap.LOINC_SYSTEM, "4548-4"), tuple(LoincMap.localSystem("nord", "LIS"), "HBA1C"));
-        assertThat(hba1c.getCategoryFirstRep().getCodingFirstRep().getCode()).isEqualTo("laboratory");
+        assertThat(hba1c.getCategoryFirstRep().getCoding()).extracting(Coding::getSystem, Coding::getCode).containsExactly(
+                tuple(LoincMap.LOINC_SYSTEM, "26436-6"),
+                tuple("http://terminology.hl7.org/CodeSystem/observation-category", "laboratory"));
+        assertThat(hba1c.getMeta().getProfile()).extracting(p -> p.getValue()).containsExactly(LabResult.MII_OBSERVATION_LAB);
+        assertThat(hba1c.getIdentifierFirstRep().getValue()).isEqualTo(hba1c.getIdElement().getIdPart());
+        assertThat(hba1c.getIdentifierFirstRep().getAssigner().getReference()).isEqualTo("Organization/nord");
         assertThat(hba1c.getSubject().getReference()).isEqualTo("Patient/nord-P1");
         assertThat(hba1c.getEncounter().getReference()).isEqualTo("Encounter/nord-V1");
         assertThat(hba1c.getValueQuantity().getValue()).isEqualByComparingTo("7.1");
