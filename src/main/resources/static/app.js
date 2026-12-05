@@ -167,14 +167,21 @@ function renderFlow(status, dashboard) {
   document.getElementById("k-mapped-sub").textContent = `of measurements have a standard concept (${totals.concepts} LOINC concepts)`;
 }
 
+const BADGE_KIND = { APPROVED: "ok", PENDING: "warn", REJECTED: "bad", WARNING: "warn" };
+
+/** A status word with a colour; the word carries the meaning, the colour only supports it. */
+function badge(text, status) {
+  return el("span", { class: `badge ${BADGE_KIND[status] ?? ""}` }, text);
+}
+
 function renderQuality(quality) {
-  const outcomes = [["Valid", quality.valid], ["Loaded with warnings", quality.warnings], ["Rejected", quality.rejected]];
-  document.getElementById("outcomes").replaceChildren(...outcomes.map(([label, count]) =>
-    el("div", {}, el("dt", {}, label), el("dd", {}, fmt.format(count),
+  const outcomes = [["Valid", quality.valid, "ok"], ["Loaded with warnings", quality.warnings, "warn"], ["Rejected", quality.rejected, "bad"]];
+  document.getElementById("outcomes").replaceChildren(...outcomes.map(([label, count, kind]) =>
+    el("div", { class: kind }, el("dt", {}, label), el("dd", {}, fmt.format(count),
       el("span", { class: "of" }, ` ${quality.records ? Math.round((count / quality.records) * 1000) / 10 : 0} %`)))));
   table(document.getElementById("issues"), [["Finding"], ["Outcome"], ["Records", "num"], ["Example"]],
     quality.issues.map((i) => el("tr", {}, ...cells([
-      [el("code", {}, i.code)], [i.severity === "REJECTED" ? "rejected" : "warning"],
+      [el("code", {}, i.code)], [i.severity === "REJECTED" ? badge("rejected", "REJECTED") : badge("warning", "WARNING")],
       [fmt.format(i.records), "num"], [i.example]]))));
 }
 
@@ -197,7 +204,7 @@ function renderReview(terminology) {
   table(review, [["Hospital"], ["Source"], ["Local code"], ["Local name"], ["Status"], ["Proposed LOINC"], ["Measurements", "num"]],
     waiting.map((t) => el("tr", {}, ...cells([
       [t.hospital], [t.source], [el("code", {}, t.localCode)], [t.localName],
-      [el("span", { class: "unmapped" }, t.status.toLowerCase())],
+      [badge(t.status.toLowerCase(), t.status)],
       [t.proposedLoinc ? el("code", {}, t.proposedLoinc) : "–"], [fmt.format(t.measurements), "num"]]))));
   target.replaceChildren(review);
 }
@@ -281,7 +288,7 @@ function renderTerminology(terminology) {
     [["Hospital"], ["Source"], ["Local code"], ["Local name"], ["Status"], ["LOINC"], ["OMOP concept"], ["Measurements", "num"]],
     terminology.map((t) => el("tr", {}, ...cells([
       [t.hospital], [t.source], [el("code", {}, t.localCode)], [t.localName],
-      [t.version ? `${t.status.toLowerCase()}, v${t.version}` : t.status.toLowerCase()],
+      [el("span", {}, badge(t.status.toLowerCase(), t.status), t.version ? ` v${t.version}` : "")],
       [t.loinc ? el("code", {}, t.loinc) : el("span", { class: "unmapped" }, "not mapped")],
       [t.conceptId ? `${t.conceptName} (${t.conceptId})` : "0"],
       [fmt.format(t.measurements), "num"]]))));

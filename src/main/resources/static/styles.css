@@ -12,6 +12,7 @@
   --warn: #b26b00;
   --bad: #c62f30;
   --radius: 8px;
+  --ease: 150ms ease-out;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   font-size: 15px;
   line-height: 1.45;
@@ -140,16 +141,22 @@ select {
 .chart text { fill: var(--text-secondary); font-size: 11px; font-variant-numeric: tabular-nums; }
 .chart .grid { stroke: var(--grid); stroke-width: 1; }
 .chart .axis { stroke: var(--line); stroke-width: 1; }
-.chart .bar { fill: var(--series-1); }
+.chart .bar { fill: var(--series-1); transition: fill var(--ease); }
 .chart .bar.active { fill: var(--series-1-hover); }
 .chart .hit { fill: transparent; cursor: default; }
 .chart .marker { stroke: var(--text-primary); stroke-width: 1; }
 .chart .marker-label { fill: var(--text-primary); }
 
 details { margin-top: 12px; font-size: 0.875rem; }
-summary { cursor: pointer; color: var(--text-secondary); }
+summary { cursor: pointer; color: var(--text-secondary); padding: 4px 0; }
+summary:hover { color: var(--text-primary); }
+details[open] > summary { margin-bottom: 8px; }
 
 .outcomes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 12px; }
+.outcomes > div { border-left: 3px solid var(--line); padding-left: 10px; }
+.outcomes > .ok { border-left-color: var(--ok); }
+.outcomes > .warn { border-left-color: var(--warn); }
+.outcomes > .bad { border-left-color: var(--bad); }
 .outcomes dt { font-size: 0.8125rem; color: var(--text-secondary); }
 .outcomes dd { margin: 0; font-size: 1.6rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 .outcomes .of { font-size: 0.875rem; font-weight: 400; color: var(--text-secondary); }
@@ -166,14 +173,27 @@ summary { cursor: pointer; color: var(--text-secondary); }
 
 .scroll { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+td { transition: background-color var(--ease); }
 th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { font-weight: 600; color: var(--text-secondary); font-size: 0.8125rem; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 tbody tr:last-child td { border-bottom: 0; }
 tr.selectable { cursor: pointer; }
-tr.selectable:hover td, tr.selected td { background: color-mix(in srgb, var(--series-1) 8%, transparent); }
+tbody tr:hover td, tr.selected td { background: color-mix(in srgb, var(--series-1) 8%, transparent); }
 code { white-space: nowrap; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 0.8125rem; }
 .unmapped { color: var(--bad); font-weight: 600; }
+.badge {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.badge.ok { color: var(--ok); }
+.badge.warn { color: var(--warn); }
+.badge.bad { color: var(--bad); }
 
 .tooltip {
   position: fixed;
@@ -192,6 +212,15 @@ footer { margin-top: 32px; color: var(--text-secondary); font-size: 0.8125rem; }
 a { color: var(--series-1); }
 :focus-visible { outline: 2px solid var(--series-1); outline-offset: 2px; }
 tr:focus-visible { outline-offset: -2px; }
+
+@media (pointer: coarse) {
+  select { min-height: 44px; }
+  summary { padding: 12px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
 
 @media (max-width: 800px) {
   main { grid-template-columns: minmax(0, 1fr); }
