@@ -89,6 +89,10 @@ The tests cover every validation rule, the v2 and CSV mappers of both hospitals 
 - The OMOP load rebuilds the tables from the FHIR server on every run instead of loading increments (idempotent and transactional, fast at this size), and covers only the tables lab data needs.
 - No authentication or TLS: the FHIR server and the dashboard are open, as is usual for a local development stack. The architecture document lists what a production deployment needs.
 
+## Related projects
+
+[fhir-terminology-service](https://github.com/yasssssssserrr/fhir-terminology-service) serves this repository's reviewed lab code to LOINC table as a FHIR ConceptMap (with value sets and code system lookups). The pipeline does not call it; the table is a copy. [fhir-isik-mii-validator](https://github.com/yasssssssserrr/fhir-isik-mii-validator) checks FHIR resources against the German profiles. See [how the projects relate](https://github.com/yasssssssserrr/yasssssssserrr#how-the-projects-relate).
+
 ## License
 
 [MIT](LICENSE) © Yasser Ibourk
