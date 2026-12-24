@@ -13,7 +13,7 @@ Hospitals still exchange most clinical data as HL7 v2, while research networks s
 
 The patients are synthetic, generated with [Synthea](https://github.com/synthetichealth/synthea). The [architecture document](docs/ARCHITECTURE.md) has the validation rules, the mapping tables, the id and ownership rules, the terminology review workflow, the design decisions, and what a production deployment would add.
 
-**Stack:** Java 17, Spring Boot 4, HAPI v2 (v2.5.1 structures), HAPI FHIR (R4), DuckDB, plain HTML/CSS/JS
+**Stack:** Java 17, Spring Boot 4, HAPI v2 (v2.5.1 structures), HAPI FHIR (R4), DuckDB, plain HTML/CSS/JS ([design rules](DESIGN.md))
 
 ![The dashboard: source records by validation outcome, FHIR resources, OMOP measurements and LOINC coverage, the most frequent data quality findings, coverage per hospital and the codes awaiting review](docs/screenshots/dashboard.png)
 

@@ -190,7 +190,10 @@ function renderHospitals(hospitals) {
     [["Hospital"], ["Persons", "num"], ["Visits", "num"], ["Results", "num"], ["Codes", "num"], ["Coverage", "num"]],
     hospitals.map((h) => el("tr", {}, ...cells([
       [h.name], [fmt.format(h.persons), "num"], [fmt.format(h.visits), "num"], [fmt.format(h.measurements), "num"],
-      [`${h.mappedCodes}/${h.codes}`, "num"], [`${(h.mappedShare * 100).toFixed(1)} %`, "num"]]))));
+      [`${h.mappedCodes}/${h.codes}`, "num"],
+      [el("span", { class: "inline-meter" },
+        el("span", { class: "meter", role: "presentation" }, el("span", { style: `width: ${h.mappedShare * 100}%` })),
+        `${(h.mappedShare * 100).toFixed(1)} %`), "num"]]))));
 }
 
 function renderReview(terminology) {
